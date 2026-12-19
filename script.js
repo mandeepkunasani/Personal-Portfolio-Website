@@ -186,8 +186,8 @@ function boot(done) {
   if (reduce || seen) { el.style.transition = 'none'; finish(); return; }
 
   const pct = document.getElementById('bootPct'), bar = document.getElementById('bootBar'), line = document.getElementById('bootLine');
-  const steps = ['loading modules…', 'mounting /projects', 'linking internships', 'compiling research', 'warming up GPU', 'ready'];
-  const total = 2200; let start = null, stopped = false;
+  const steps = ['loading', 'projects', 'experience', 'research', 'ready'];
+  const total = 1400; let start = null, stopped = false;
   const tick = t => {
     if (stopped) return;
     if (!start) start = t;
@@ -219,7 +219,7 @@ function countUp(el) {
 /* ---------- typed role ---------- */
 function typed() {
   const el = document.getElementById('typed');
-  const words = ['building AI systems', 'shipping full-stack apps', 'writing distributed backends', 'researching AI data-center cooling'];
+  const words = ['intelligent', 'reliable', 'real-time', 'scalable'];
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   let w = 0, i = words[0].length, del = true;
   const loop = () => {
@@ -293,4 +293,4 @@ const fmt = new Intl.DateTimeFormat('en-IN', { timeZone: 'Asia/Kolkata', hour: '
 const tickClock = () => { clock.textContent = `Chennai · ${fmt.format(new Date())} IST`; };
 tickClock(); setInterval(tickClock, 15000);
 
-console.log('%cMK.OS', 'font:700 20px monospace;color:#a78bfa', '\nDeveloped by Mandeep Kunasani · mandeepkunasani@gmail.com · 9573462444');
+console.log('%cMandeep Kunasani', 'font:italic 20px serif;color:#c4532a', '\nDeveloped by Mandeep Kunasani · mandeepkunasani@gmail.com · 9573462444');
