@@ -197,11 +197,14 @@ function renderMarquee() {
 function boot(done) {
   const el = document.getElementById('boot');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const seen = sessionStorage.getItem('mk-booted');
+  let seen = null;
+  try { seen = sessionStorage.getItem('mk-booted'); } catch (e) { /* storage blocked */ }
+  let finished = false;
   const finish = () => {
+    if (finished) return; finished = true;
     el.classList.add('is-done');
     document.body.classList.remove('is-booting');
-    sessionStorage.setItem('mk-booted', '1');
+    try { sessionStorage.setItem('mk-booted', '1'); } catch (e) { /* storage blocked */ }
     done();
   };
   if (reduce || seen) { el.style.transition = 'none'; finish(); return; }
@@ -222,7 +225,7 @@ function boot(done) {
   requestAnimationFrame(tick);
   const skip = () => { if (stopped) return; stopped = true; finish(); };
   document.getElementById('bootSkip').addEventListener('click', skip);
-  addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === 'Escape') skip(); }, { once: true });
+  addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === 'Escape') skip(); });
 }
 
 /* ---------- counters ---------- */
@@ -230,8 +233,8 @@ function countUp(el) {
   const to = parseFloat(el.dataset.count), dec = +(el.dataset.dec || 0);
   const t0 = performance.now(), dur = 1200;
   const f = t => {
-    const k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 3);
-    el.textContent = (to * e).toFixed(dec) + (k === 1 && !dec && to >= 10 ? '+' : '');
+    const k = Math.max(0, Math.min(1, (t - t0) / dur)), e = 1 - Math.pow(1 - k, 3);
+    el.textContent = (to * e).toFixed(dec);
     if (k < 1) requestAnimationFrame(f);
   };
   requestAnimationFrame(f);
