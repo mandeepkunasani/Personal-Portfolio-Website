@@ -1,467 +1,340 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-    <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
-    <title>Mandeep Portfolio</title>
-
-    <link rel="stylesheet"
-          href="style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mandeep Kunasani · AI & Full-Stack Engineer</title>
+  <meta name="description" content="Mandeep Kunasani, B.Tech CSE at SRM IST Chennai. AI/ML, full-stack and systems engineering projects, internships, and an accepted ITherm 2027 paper.">
+  <meta name="theme-color" content="#08070d">
+  <meta property="og:title" content="Mandeep Kunasani · AI & Full-Stack Engineer">
+  <meta property="og:description" content="Projects, internships, research and contact.">
+  <meta property="og:image" content="mandeep-og.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2308070d'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='28' fill='%23b9a6ff'%3EMK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="mandeep.webp">
+  <link rel="stylesheet" href="style.css">
 </head>
+<body class="is-booting">
 
-<body>
-
-<!-- NAVBAR -->
-<nav>
-<h2>Mandeep Portfolio</h2>
-<ul>
-    <li><a href="#about">About</a></li>
-    <li><a href="#education">Education</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#internships">Internships</a></li>
-    <li><a href="#contact">Contact</a></li>
-</ul>
-</nav>
-<!-- HERO SECTION -->
-<section class="hero">
-<img src="profile.jpg" class="profile-pic" alt="Profile Photo">
-
-<h1>
-    Mandeep Kunasani
-</h1>
-<p>
-    Computer Science Engineering Student |
-    Data Science Enthusiast |
-    Python Developer |
-    Future Software Engineer
-</p>
-<div class="hero-buttons">
-    <a href="Resume.pdf" download>
-        <button>📄 Download Resume</button>
-    </a>
-    <a href="https://github.com/mandeepkunasani"
-       target="_blank">
-        <button>💻 GitHub</button>
-    </a>
-    <a href="https://www.linkedin.com/in/mandeep-kunasani-049171403"
-       target="_blank">
-        <button>🔗 LinkedIn</button>
-    </a>
-</div>
-<div class="stats">
-    <div class="stat-card">
-        <h3>15+</h3>
-        <p>Projects</p>
+<!-- ============ BOOT SEQUENCE ============ -->
+<div class="boot" id="boot" aria-hidden="true">
+  <div class="boot__top">
+    <span class="mono">MK.OS // initializing system</span>
+    <span class="mono boot__ver">portfolio build 2026.12</span>
+  </div>
+  <div class="boot__center">
+    <h1 class="boot__name"><span>MANDEEP</span><span class="grad">KUNASANI</span></h1>
+    <p class="mono boot__role">AI · FULL-STACK · SYSTEMS ENGINEER</p>
+    <div class="boot__pct"><span id="bootPct">0</span>%</div>
+  </div>
+  <div class="boot__bottom">
+    <div class="boot__bar"><i id="bootBar"></i></div>
+    <div class="boot__status mono">
+      <span id="bootLine">loading modules…</span>
+      <span>secure connection</span>
     </div>
-    <div class="stat-card">
-        <h3>10+</h3>
-        <p>Internships</p>
+    <button class="boot__skip mono" id="bootSkip" type="button">skip ↵</button>
+  </div>
+</div>
+
+<div class="progress" id="progress"></div>
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo">mandeep<span>.</span></a>
+  <nav class="nav__links" id="navLinks" aria-label="Main">
+    <a href="#stack">Stack</a>
+    <a href="#projects">Projects</a>
+    <a href="#research">Research</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav__right">
+    <span class="nav__clock mono" id="clock">Chennai · --:-- IST</span>
+    <a class="pill pill--solid" href="Mandeep_Kunasani_Resume.pdf" download>Resume</a>
+    <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero__text reveal">
+      <p class="tag mono"><span class="dot"></span>open to internships &amp; SDE roles</p>
+      <h1 class="hero__title">
+        <span class="line">Mandeep</span>
+        <span class="line grad">Kunasani</span>
+      </h1>
+      <p class="hero__role mono">&gt; <span id="typed">building AI systems</span><span class="caret">_</span></p>
+      <p class="hero__lede">
+        B.Tech CSE at SRM Institute of Science and Technology, Chennai. I build across AI/ML,
+        full-stack web and backend systems, from an AI + IoT aquaculture platform to a school ERP
+        built for real use, plus research on predictive cooling for AI data centers.
+      </p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#projects">View projects <span>→</span></a>
+        <a class="btn" href="https://github.com/mandeepkunasani" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/mandeep-kunasani-049171403" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b data-count="0" id="statProjects">0</b><span>projects</span></div>
+        <div class="stat"><b data-count="4">0</b><span>internships</span></div>
+        <div class="stat"><b data-count="8.7" data-dec="1">0</b><span>CGPA / 10</span></div>
+        <div class="stat"><b data-count="1">0</b><span>paper accepted</span></div>
+      </div>
     </div>
-    <div class="stat-card">
-        <h3>8.7</h3>
-        <p>CGPA</p>
+
+    <div class="hero__photo reveal">
+      <div class="photo">
+        <div class="photo__ring"></div>
+        <div class="photo__halo"></div>
+        <img src="mandeep.webp" alt="Mandeep Kunasani" width="760" height="995" fetchpriority="high">
+        <div class="photo__hud mono">
+          <span>ID // MK-2028</span>
+          <span class="ok">● online</span>
+        </div>
+        <div class="photo__chip photo__chip--a mono">SRM IST · CSE</div>
+        <div class="photo__chip photo__chip--b mono">ITherm 2027 ✓</div>
+      </div>
     </div>
-</div>
-</section>
-<!-- ABOUT SECTION -->
-<section id="about">
-<h2>About Me</h2>
-<p>
-    I am Mandeep Kunasani, a Computer Science and Engineering student
-    at SRM Institute of Science and Technology, Chennai.
-    I am passionate about Artificial Intelligence, Data Science,
-    Machine Learning, Software Development and Web Technologies.
-    Through internships, technical projects, volunteering activities,
-    and leadership opportunities, I continuously work on enhancing
-    my technical expertise and problem-solving skills.
-    My goal is to become a skilled Software Engineer and contribute
-    to innovative technology solutions that create real-world impact.
-</p>
-</section>
-<!-- EDUCATION -->
-<section id="education">
-<h2>Education</h2>
-<div class="project-card">
-    <h3>
-        🎓 SRM Institute of Science and Technology, Chennai
-    </h3>
-    <p>
-        Bachelor of Technology (B.Tech)
-    </p>
-    <p>
-        Computer Science and Engineering
-    </p>
-    <p>
-        Duration :
-        2024 - 2028
-    </p>
-    <p>
-        Current CGPA :
-        <strong>8.7 / 10</strong>
-    </p>
-    <p>
-        Status :
-        Pursuing
-    </p>
-</div>
-<div class="project-card">
-    <h3>
-        🏫 Intermediate Education (Class XII)
-    </h3>
-    <p>
-        Board of Intermediate Education
-    </p>
-    <p>
-        Duration :
-        2022 - 2024
-    </p>
-    <p>
-        Percentage :
-        <strong>85%</strong>
-    </p>
-    <p>
-        Status :
-        Completed
-    </p>
-</div>
-<div class="project-card">
-    <h3>
-        📚 Secondary School Education (Class X)
-    </h3>
-    <p>
-        Board of Secondary Education
-    </p>
-    <p>
-        Duration :
-        2021 - 2022
-    </p>
-    <p>
-        Percentage :
-        <strong>92%</strong>
-    </p>
-    <p>
-        Status :
-        Completed
-    </p>
-</div>
-</section>
-<!-- SKILLS -->
-<section id="skills">
-<h2>Technical Skills</h2>
-<div class="project-card">
-    <h3>💻 Programming Languages</h3>
-    <p>
-        Python, C, C++, JavaScript, SQL
-    </p>
-</div>
-<div class="project-card">
-    <h3>🌐 Web Development</h3>
-    <p>
-        HTML, CSS, JavaScript,
-        Responsive Web Design
-    </p>
-</div>
-<div class="project-card">
-    <h3>📊 Data Science & Analytics</h3>
-    <p>
-        Data Analysis,
-        Data Visualization,
-        Machine Learning,
-        Artificial Intelligence
-    </p>
-</div>
-<div class="project-card">
-    <h3>🤖 AI & Machine Learning</h3>
-    <p>
-        Supervised Learning,
-        Classification Models,
-        Prediction Models,
-        Natural Language Processing
-    </p>
-</div>
-<div class="project-card">
-    <h3>🗄 Database Technologies</h3>
-    <p>
-        SQL,
-        MySQL,
-        Database Design
-    </p>
-</div>
-<div class="project-card">
-    <h3>🛠 Tools & Platforms</h3>
-    <p>
-        Git,
-        GitHub,
-        VS Code,
-        PyCharm,
-        Jupyter Notebook
-    </p>
-</div>
-<div class="project-card">
-    <h3>🚀 Soft Skills</h3>
-    <p>
-        Leadership,
-        Team Collaboration,
-        Communication,
-        Problem Solving,
-        Time Management
-    </p>
-</div>
-</section>
-<!-- PROJECTS -->
-<section id="projects">
-<h2>Featured Projects</h2>
-<div class="project-card">
-    <h3>⭐ SmartVisionPlus (Flagship Project)</h3>
-    <p>
-        SmartVisionPlus is my flagship Artificial Intelligence project
-        focused on intelligent image understanding and smart automation.
-        The project demonstrates Machine Learning, Computer Vision,
-        Artificial Intelligence, and real-world problem solving.
-    </p>
-</div>
-<div class="project-card">
-    <h3>🌍 GeoVision Pro</h3>
-    <p>
-        Location-based service application developed using Python.
-        Features include weather integration, Google Maps support,
-        location search, current location detection,
-        search history and nearby services discovery.
-    </p>
-</div>
-<div class="project-card">
-    <h3>📄 AI Resume Analyzer</h3>
-    <p>
-        Intelligent resume screening and analysis platform
-        utilizing Artificial Intelligence techniques
-        for evaluating resumes and generating insights.
-    </p>
-</div>
-<div class="project-card">
-    <h3>🏥 Hospital Management Portal</h3>
-    <p>
-        Complete hospital administration platform designed
-        for patient record management, appointments,
-        healthcare services and administration workflows.
-    </p>
-</div>
-<div class="project-card">
-    <h3>⚖️ E-Court Pro</h3>
-    <p>
-        Digital legal management system developed
-        for efficient handling of court records,
-        case tracking and judicial workflows.
-    </p>
-</div>
-<div class="project-card">
-    <h3>🏢 ERP System</h3>
-    <p>
-        Enterprise Resource Planning platform
-        designed to streamline organizational
-        operations and resource management.
-    </p>
-</div>
-<div class="project-card">
-    <h3>🧬 DNA Sequence Matcher</h3>
-    <p>
-        Bioinformatics project developed for
-        DNA sequence comparison and matching
-        using computational analysis techniques.
-    </p>
-</div>
-<div class="project-card">
-    <h3>📰 Selective News Summarizer</h3>
-    <p>
-        AI-powered news summarization application
-        designed to extract key insights
-        from lengthy news articles.
-    </p>
-</div>
-<div class="project-card">
-    <h3>🛡️ Hate Speech Detection</h3>
-    <p>
-        Machine Learning based content moderation
-        system capable of detecting
-        harmful and offensive content.
-    </p>
-</div>
-<div class="project-card">
-    <h3>📊 Additional Projects</h3>
-    <p>
-        Titanic Survival Prediction,
-        Food Label Analyser,
-        Exam Portal,
-        Smart Campus Resource Management,
-        AI-based Academic Projects
-        and several Data Science applications.
-    </p>
-</div>
-</section>
-<!-- INTERNSHIPS -->
-<section id="internships">
-<h2>Internships & Professional Experience</h2>
-<div class="project-card">
-    <h3>📊 Data Science Internships</h3>
-    <ul>
-        <li>OneStop AI</li>
-        <li>iStudio</li>
-        <li>Skillumni</li>
-        <li>BSERC</li>
-        <li>Upskill Campus</li>
-        <li>ScholarX</li>
-        <li>Decode Labs</li>
-    </ul>
-    <p>
-        Worked on Data Science, Machine Learning,
-        Data Analytics, Artificial Intelligence,
-        and real-world problem-solving projects.
-    </p>
-</div>
-<div class="project-card">
-    <h3>🌐 Web Development Internships</h3>
-    <ul>
-        <li>Internshala</li>
-        <li>Yinolite</li>
-        <li>iStudio Web Development</li>
-    </ul>
-    <p>
-        Gained experience in Frontend Development,
-        Web Design, Responsive Websites,
-        and modern web technologies.
-    </p>
-</div>
-<div class="project-card">
-    <h3>🏆 Certifications & Training</h3>
-    <p>
-        Successfully completed multiple internship
-        programs and technical training sessions
-        in Data Science, Artificial Intelligence,
-        Machine Learning and Web Development.
-    </p>
-</div>
-</section>
-<!-- LEADERSHIP & VOLUNTEERING -->
-<section id="leadership">
-<h2>Leadership & Volunteering</h2>
-<div class="project-card">
-    <h3>🎖 TechNGlobal Campus Ambassador</h3>
-    <p>
-        Represented TechNGlobal as a Campus Ambassador,
-        promoting technical initiatives and student engagement
-        activities within the university community.
-    </p>
-    <p>
-        Received a Letter of Recommendation
-        for outstanding contribution and participation.
-    </p>
-</div>
-<div class="project-card">
-    <h3>💜 She Can Foundation</h3>
-    <p>
-        Served as a Fundraising Volunteer,
-        supporting social impact initiatives
-        and community development programs.
-    </p>
-</div>
-<div class="project-card">
-    <h3>🌟 Naye Pankh Foundation</h3>
-    <p>
-        Contributed as a Fundraising Volunteer
-        and participated in awareness and outreach activities.
-    </p>
-</div>
-<div class="project-card">
-    <h3>🤝 InAmigos Foundation</h3>
-    <p>
-        Selected for multiple functional roles including:
-    </p>
-    <ul>
-        <li>Content Writing Team</li>
-        <li>Graphic Design Team</li>
-        <li>Digital Marketing Team</li>
-    </ul>
-</div>
-</section>
-<!-- ACHIEVEMENTS -->
-<section id="achievements">
-<h2>Achievements</h2>
-<div class="project-card">
-    <ul>
-        <li>
-            Maintained a CGPA of 8.7 in B.Tech CSE.
-        </li>
-        <li>
-            Successfully completed multiple internships
-            in Data Science and Web Development.
-        </li>
-        <li>
-            Built 15+ academic and industry-oriented projects.
-        </li>
-        <li>
-            Received Letter of Recommendation as Campus Ambassador.
-        </li>
-        <li>
-            Actively participated in technical events,
-            hackathons and professional development programs.
-        </li>
-        <li>
-            Developed expertise in Artificial Intelligence,
-            Machine Learning, Data Science and Software Development.
-        </li>
-    </ul>
-</div>
-</section>
-<!-- CONTACT -->
-<section id="contact">
+  </section>
 
-<h2>Contact Me</h2>
+  <!-- skill marquee -->
+  <div class="marquee" aria-label="Skills">
+    <div class="marquee__row" id="marqueeA"></div>
+    <div class="marquee__row marquee__row--rev" id="marqueeB"></div>
+  </div>
 
-<div class="project-card">
+  <!-- ============ STACK MAP ============ -->
+  <section id="stack" class="section">
+    <div class="section__head reveal">
+      <span class="eyebrow mono">// 01 · stack map</span>
+      <h2>Core execution map</h2>
+      <p>Four layers I work across, and the tools I reach for in each.</p>
+    </div>
+    <div class="nodes">
+      <article class="node glass reveal">
+        <span class="node__id mono">// NODE 01</span>
+        <h3>AI &amp; Machine Learning</h3>
+        <p>Models that forecast, detect and read: LSTM forecasting, YOLO vision and NLP.</p>
+        <div class="chips"><i>Python</i><i>PyTorch</i><i>scikit-learn</i><i>YOLO</i><i>LSTM</i><i>NLP</i><i>LLMs / RAG</i></div>
+      </article>
+      <article class="node glass reveal">
+        <span class="node__id mono">// NODE 02</span>
+        <h3>Backend &amp; Data</h3>
+        <p>APIs, queues and databases: REST services, event streams and SQL.</p>
+        <div class="chips"><i>FastAPI</i><i>Express</i><i>Go</i><i>PostgreSQL</i><i>MySQL</i><i>Redis</i><i>Kafka</i></div>
+      </article>
+      <article class="node glass reveal">
+        <span class="node__id mono">// NODE 03</span>
+        <h3>Frontend &amp; Product</h3>
+        <p>Interfaces people use every day: dashboards, portals and mobile apps.</p>
+        <div class="chips"><i>React</i><i>TypeScript</i><i>JavaScript</i><i>Streamlit</i><i>Expo</i><i>HTML / CSS</i></div>
+      </article>
+      <article class="node glass reveal">
+        <span class="node__id mono">// NODE 04</span>
+        <h3>Systems &amp; Deploy</h3>
+        <p>Getting it live and keeping it observable, on solid CS fundamentals.</p>
+        <div class="chips"><i>Render</i><i>Vercel</i><i>Neon</i><i>Docker</i><i>Git</i><i>ESP32 / IoT</i><i>Java · C · C++</i></div>
+      </article>
+    </div>
+  </section>
 
-    <h3>📞 Contact Information</h3>
+  <!-- ============ PROJECTS ============ -->
+  <section id="projects" class="section">
+    <div class="section__head reveal">
+      <span class="eyebrow mono">// 02 · projects</span>
+      <h2>Everything I've built, <span class="grad">ranked</span></h2>
+      <p>Every project on my GitHub, public and private, ordered from flagship work down to early learning projects. Private repos have no code link; code is available on request.</p>
+    </div>
 
-    <p>
-        <strong>Mobile:</strong>
-        9573462444
-    </p>
+    <div class="toolbar reveal">
+      <div class="filters" aria-label="Filter projects">
+        <button class="filter is-on" data-filter="all" type="button">All <span id="cAll"></span></button>
+        <button class="filter" data-filter="live" type="button">Live demo <span id="cLive"></span></button>
+        <button class="filter" data-filter="public" type="button">Public <span id="cPublic"></span></button>
+        <button class="filter" data-filter="private" type="button">Private <span id="cPrivate"></span></button>
+      </div>
+      <label class="search mono">
+        <span aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="search name or stack…" autocomplete="off" aria-label="Search projects">
+      </label>
+    </div>
 
-    <p>
-        <strong>Personal Email:</strong>
-        mandeepkunasani@gmail.com
-    </p>
+    <div id="tiers"></div>
+    <p class="empty mono" id="empty" hidden>no match // try another word</p>
+  </section>
 
-    <p>
-        <strong>College Email:</strong>
-        mk7176@srmist.edu.in
-    </p>
+  <!-- ============ RESEARCH ============ -->
+  <section id="research" class="section">
+    <div class="section__head reveal">
+      <span class="eyebrow mono">// 03 · research</span>
+      <h2>Research</h2>
+    </div>
+    <article class="paper glass reveal">
+      <div class="paper__meta mono">
+        <span class="badge badge--live">Accepted</span>
+        <span>ITherm 2027 · abstract ITherm27-323</span>
+        <span>full paper in progress</span>
+      </div>
+      <h3>Workload-Aware Predictive Control of Liquid Cooling Systems for AI Data Centers</h3>
+      <p>
+        AI training racks heat up in bursts that reactive cooling answers too late. This work forecasts GPU workload
+        with an LSTM and uses the forecast to drive the coolant distribution unit ahead of the heat, tested on a simulated
+        GPU thermal and coolant-loop model built in Python and compared against baseline controllers.
+      </p>
+      <div class="chips"><i>Python</i><i>LSTM forecasting</i><i>PyTorch</i><i>Thermal simulation</i><i>Control systems</i></div>
+      <p class="paper__co mono">co-author: Hansika Sharon · SRM IST, CSE</p>
+    </article>
+  </section>
 
-    <p>
-        <strong>LinkedIn:</strong>
-        <a href="https://www.linkedin.com/in/mandeep-kunasani-049171403"
-           target="_blank">
-            View LinkedIn Profile
-        </a>
-    </p>
+  <!-- ============ EXPERIENCE ============ -->
+  <section id="experience" class="section">
+    <div class="section__head reveal">
+      <span class="eyebrow mono">// 04 · experience</span>
+      <h2>Internships</h2>
+    </div>
+    <ol class="timeline">
+      <li class="reveal">
+        <span class="timeline__date mono">Jun – Jul 2026</span>
+        <div class="glass timeline__card">
+          <h3>Web Development Intern <em>· Yinolite Solution</em></h3>
+          <p>Built and maintained web pages during a one-month web development internship.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="timeline__date mono">Jun – Jul 2026</span>
+        <div class="glass timeline__card">
+          <h3>Full Stack Development Intern <em>· CodeAlpha (virtual)</em></h3>
+          <p>Completed the one-month virtual full stack development internship program.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="timeline__date mono">Feb – May 2026</span>
+        <div class="glass timeline__card">
+          <h3>Data Science Intern <em>· iStudio</em></h3>
+          <p>COVID-19 data analysis and visualization on real-world datasets, plus web development work.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="timeline__date mono">Mar – Apr 2025</span>
+        <div class="glass timeline__card">
+          <h3>Data Science Intern <em>· 1Stop.ai (IIT program)</em></h3>
+          <p>Built hate speech detection with machine learning; hands-on NLP and model building.</p>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="timeline__date mono">more programs</span>
+        <div class="glass timeline__card">
+          <h3>Training &amp; virtual programs</h3>
+          <p>Data science and web development programs with Skillumni, BSERC, Upskill Campus, ScholarX, Decode Labs and Internshala.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
 
-    <p>
-        <strong>GitHub:</strong>
-        <a href="https://github.com/mandeepkunasani"
-           target="_blank">
-            View GitHub Profile
-        </a>
-    </p>
+  <!-- ============ EDUCATION + ACTIVITIES ============ -->
+  <section id="education" class="section">
+    <div class="section__head reveal">
+      <span class="eyebrow mono">// 05 · education &amp; activities</span>
+      <h2>Education</h2>
+    </div>
+    <div class="edu">
+      <article class="glass edu__card edu__card--main reveal">
+        <span class="mono edu__when">2024 – 2028 · expected June 2028</span>
+        <h3>SRM Institute of Science and Technology, Chennai</h3>
+        <p>B.Tech, Computer Science and Engineering (Core)</p>
+        <div class="edu__score"><b>8.7</b><span>/ 10 CGPA</span></div>
+        <p class="edu__course mono">DSA · DBMS · OOP · Operating Systems</p>
+      </article>
+      <article class="glass edu__card reveal">
+        <span class="mono edu__when">2022 – 2024</span>
+        <h3>Sri Chaitanya College, Vijayawada</h3>
+        <p>Class XII</p>
+        <div class="edu__score"><b>85</b><span>%</span></div>
+      </article>
+      <article class="glass edu__card reveal">
+        <span class="mono edu__when">2022</span>
+        <h3>KKR Gowtham School, Gudivada</h3>
+        <p>Class X</p>
+        <div class="edu__score"><b>91.2</b><span>%</span></div>
+      </article>
+    </div>
 
-    <p>
-        Chennai, Tamil Nadu, India
-    </p>
+    <div class="acts">
+      <article class="glass act reveal">
+        <span class="node__id mono">// hackathons</span>
+        <ul>
+          <li><b>Sharpathon Hackathon</b> qualified for Round 2 (chatbot development)</li>
+          <li><b>Founders Club Hackathon</b> chatbot solution</li>
+          <li><b>Sentinels Hackathon</b> and <b>Code Craft Challenge</b> participant</li>
+        </ul>
+      </article>
+      <article class="glass act reveal">
+        <span class="node__id mono">// tech societies</span>
+        <ul>
+          <li><b>PLACV's</b> member, SRM</li>
+          <li><b>GDC</b> Game Development Club</li>
+          <li><b>ACM Student Chapter</b> SRM</li>
+        </ul>
+      </article>
+      <article class="glass act reveal">
+        <span class="node__id mono">// leadership &amp; volunteering</span>
+        <ul>
+          <li><b>TechNGlobal</b> Campus Ambassador, with a Letter of Recommendation</li>
+          <li><b>She Can Foundation</b> and <b>Naye Pankh Foundation</b> fundraising volunteer</li>
+          <li><b>InAmigos Foundation</b> content writing, graphic design and digital marketing teams</li>
+        </ul>
+      </article>
+    </div>
+  </section>
 
-</div>
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="section">
+    <div class="contact glass reveal">
+      <div class="contact__left">
+        <span class="eyebrow mono">// 06 · contact</span>
+        <h2>Let's build something <span class="grad">real</span>.</h2>
+        <p>Internships, SDE roles, research or a project idea. Reach me any way below.</p>
+        <a class="btn btn--primary" href="mailto:mandeepkunasani@gmail.com">Say hello <span>→</span></a>
+      </div>
+      <div class="term mono" aria-label="Contact details">
+        <div class="term__bar"><i></i><i></i><i></i><span>~/contact</span></div>
+        <p><span class="k">$</span> whoami</p>
+        <p class="o">mandeep kunasani · chennai, india</p>
+        <p><span class="k">$</span> cat contact.json</p>
+        <p class="o">{</p>
+        <p class="o in">"email": <a href="mailto:mandeepkunasani@gmail.com">"mandeepkunasani@gmail.com"</a>,</p>
+        <p class="o in">"college": <a href="mailto:mk7176@srmist.edu.in">"mk7176@srmist.edu.in"</a>,</p>
+        <p class="o in">"phone": <a href="tel:+919573462444">"+91 95734 62444"</a>,</p>
+        <p class="o in">"github": <a href="https://github.com/mandeepkunasani" target="_blank" rel="noopener">"mandeepkunasani"</a>,</p>
+        <p class="o in">"linkedin": <a href="https://www.linkedin.com/in/mandeep-kunasani-049171403" target="_blank" rel="noopener">"mandeep-kunasani"</a></p>
+        <p class="o">}</p>
+        <p><span class="k">$</span> <span class="caret">_</span></p>
+      </div>
+    </div>
+  </section>
+</main>
 
-</section>
+<footer class="footer">
+  <div class="footer__credit">
+    <span class="mono footer__label">// credits</span>
+    <p>Developed by <b>Mandeep Kunasani</b></p>
+  </div>
+  <div class="footer__support mono">
+    <span>support</span>
+    <a href="mailto:mandeepkunasani@gmail.com">mandeepkunasani@gmail.com</a>
+    <a href="tel:+919573462444">+91 95734 62444</a>
+  </div>
+  <a href="#top" class="footer__top mono">↑ top</a>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
