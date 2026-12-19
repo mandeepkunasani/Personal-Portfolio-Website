@@ -9,87 +9,77 @@ const GH = 'https://github.com/mandeepkunasani/';
    vis: 'public' | 'private'   live: demo URL   wip: still being built */
 const TIERS = [
   {
-    id: 'Tier 01', title: 'Flagship', note: 'Real users, real hardware, real deployment', layout: 'flag',
+    id: 'Tier 01', title: 'Live and deployed', note: 'Ranked by how official, neat and unique each live site is', layout: 'flag',
     items: [
+      { name: 'Margadarsi One', repo: 'margadarsi-one', vis: 'public', live: 'https://margadarsi-one.onrender.com',
+        desc: 'Official website and school ERP for Margadarsi High School, Bantumilli: admissions, academics, fees and holidays, with parent, staff and director portals and live GPS bus tracking.',
+        stack: ['Python', 'PostgreSQL', 'Neon', 'Render', 'GPS'] },
       { name: 'AquaSmart', repo: 'AquaSmart', vis: 'public', live: 'https://aquasmart-5j58.onrender.com',
         desc: 'AI + IoT aquaculture platform for fish and shrimp farmers: water-quality monitoring, early alerts, camera monitoring and automated aerator control, connecting farmers with technicians, labs and feed suppliers.',
         stack: ['React', 'TypeScript', 'FastAPI', 'PostgreSQL', 'ESP32', 'ML'] },
-      { name: 'Margadarsi One', repo: 'margadarsi-one', vis: 'public', live: 'https://margadarsi-one.onrender.com',
-        desc: 'School ERP with role-based portals and live GPS bus tracking, built for real deployment at Margadarsi High School, Andhra Pradesh.',
-        stack: ['Python', 'PostgreSQL', 'Neon', 'Render', 'GPS'] },
-      { name: 'SmartVision AI', repo: 'SmartVision-AI', vis: 'public',
+      { name: 'WorkSpace Pro', repo: 'workspace-pro', vis: 'public', live: 'https://workspace-pro-mandeep.netlify.app',
+        desc: 'Team workspace SaaS: shared workspaces, Kanban boards and real-time chat, with rupee plans through Razorpay (UPI, cards, netbanking) and GST-ready invoices.',
+        stack: ['React', 'Express', 'Prisma', 'PostgreSQL', 'Razorpay'] },
+      { name: 'FoodDE', repo: 'FOOD-LABEL-ANALYSER', vis: 'public', live: 'https://foodde-mandeep.netlify.app',
+        desc: 'Snap a food label and get a 0 to 100 health score with every point explained, allergen and diet warnings, and an AI nutritionist chat.',
+        stack: ['React', 'FastAPI', 'Gemini'] },
+      { name: 'LinkNova', repo: 'linknova', vis: 'public', live: 'https://linknova-mandeep.netlify.app',
+        desc: 'Link management SaaS: branded short links, QR codes, campaigns with UTM tagging, privacy-first analytics, custom domains and a developer API.',
+        stack: ['React', 'Express', 'Prisma', 'PostgreSQL', 'Redis'] },
+      { name: 'ConnectSphere', repo: 'connectsphere', vis: 'public', live: 'https://connectsphere-mandeep.netlify.app',
+        desc: 'Real-time messaging: chats, groups, voice notes, stories and WebRTC voice and video calls, with read receipts and privacy controls.',
+        stack: ['React', 'Socket.IO', 'Express', 'PostgreSQL', 'Redis'] },
+      { name: 'EduInsight AI', repo: 'eduinsight-ai', vis: 'public', live: 'https://eduinsight-mandeep.netlify.app',
+        desc: 'Student performance analytics with transparent ML: K-Means, GMM and Ward clustering, PCA, and a from-scratch Hidden Markov Model in NumPy.',
+        stack: ['React', 'FastAPI', 'NumPy', 'scikit-learn'] },
+      { name: 'SmartVision AI', repo: 'SmartVision-AI', vis: 'public', live: 'https://smartvision-ai-r8ys.onrender.com',
         desc: 'Face-recognition attendance system with a YOLO model and backend database, built like a real college system to stop proxy attendance.',
         stack: ['Python', 'YOLO', 'Java', 'Computer Vision'] },
+      { name: 'CareerBridge', repo: 'careerbridge', vis: 'public', live: 'https://careerbridge-mandeep.netlify.app',
+        desc: 'Job portal with an applicant tracking system for recruiters and candidates, plus an AI service.',
+        stack: ['React', 'TypeScript', 'Express', 'FastAPI', 'PostgreSQL'] },
+      { name: 'BlogSphere', repo: 'blogsphere', vis: 'public', live: 'https://blogsphere-mandeep.netlify.app',
+        desc: 'Blogging and publishing platform: rich editor, editorial review, full-text search, analytics, moderation, newsletter and live notifications.',
+        stack: ['React', 'TypeScript', 'Express', 'Prisma', 'PostgreSQL'] },
+      { name: 'SRM Exam Portal', repo: 'Exam-Portal', vis: 'public', live: 'https://srm-exam-portal.onrender.com',
+        desc: 'Online exams with admin and student roles, instant results and performance tracking.',
+        stack: ['Streamlit', 'MySQL'] },
+      { name: 'Hospital Management Portal', repo: 'Hospital-Management-Portal', vis: 'public', live: 'https://hospital-portal-duaw.onrender.com',
+        desc: 'Admin, reception and doctor portals for patients, doctors and appointments.',
+        stack: ['Python', 'Streamlit', 'SQL'] },
+      { name: 'E-Court Pro', repo: 'E-Court-Pro', vis: 'public', live: 'https://e-court-pro.onrender.com',
+        desc: 'Court management: case tracking with judge, lawyer, verdict and report records.',
+        stack: ['Python', 'Streamlit', 'MySQL'] },
+      { name: 'Smart Notes', repo: 'Smart-Notes', vis: 'public', live: 'https://smart-notes-pro-69qx.onrender.com',
+        desc: 'Full-featured notes manager.',
+        stack: ['Python', 'Streamlit', 'MySQL'] },
     ],
   },
   {
-    id: 'Tier 02', title: 'Platform & systems engineering', note: 'Infrastructure-grade backends',
+    id: 'Tier 02', title: 'Platform & systems engineering', note: 'Infrastructure-grade backends, code on GitHub',
     items: [
-      { name: 'Spindle', repo: 'spindle', vis: 'private', desc: 'Durable workflow engine with a Postgres event history, deterministic replay, retries, timers, signals, cron schedules and a web console.', stack: ['Go', 'PostgreSQL', 'Docker'] },
-      { name: 'Portcullis', repo: 'portcullis', vis: 'private', desc: 'Plugin-driven API gateway: routing, load balancing, health checks, circuit breaking, auth, Redis rate limiting, caching, hot reload and a dashboard.', stack: ['Go', 'Redis', 'Docker'] },
-      { name: 'Slipway', repo: 'slipway', vis: 'private', desc: 'Self-hosted PaaS: git push to deploy any app to your own server, with automatic HTTPS, zero-downtime releases, rollbacks and one-click databases.', stack: ['Go', 'Docker', 'Caddy'] },
-      { name: 'Sightline', repo: 'sightline', vis: 'private', desc: 'Self-hosted OpenTelemetry observability: traces, logs, metrics, service map and alerts in one binary, on ClickHouse or SQLite.', stack: ['Go', 'OpenTelemetry', 'ClickHouse'] },
-      { name: 'Basalt', repo: 'basalt', vis: 'private', desc: 'Open backend on Postgres: auth, instant REST API, realtime, file storage and an admin dashboard in one self-hosted server.', stack: ['TypeScript', 'PostgreSQL', 'WebSockets'] },
-      { name: 'Vexil', repo: 'vexil', vis: 'private', desc: 'Feature flags and A/B experiments: targeting rules, percentage rollouts, live SSE updates, TypeScript and Python SDKs and a dashboard.', stack: ['Go', 'SSE', 'TypeScript', 'Python'] },
       { name: 'AgentOS', repo: 'agentos', vis: 'public', desc: 'Multi-agent AI orchestration platform: agents plan, hand off and use tools, with background jobs and vector memory.', stack: ['LangGraph', 'FastAPI', 'Celery', 'pgvector', 'React'] },
       { name: 'SentinelX', repo: 'sentinelx', vis: 'public', desc: 'Defensive AI-powered SOC/SIEM: ingests security events, flags anomalies with ML and drives analyst triage.', stack: ['FastAPI', 'Kafka', 'PostgreSQL', 'ML', 'React'] },
       { name: 'FinGuard', repo: 'finguard', vis: 'public', desc: 'Real-time fraud detection and risk scoring over a transaction stream, with an analyst dashboard.', stack: ['FastAPI', 'Kafka', 'ML', 'React'] },
       { name: 'DataPulse', repo: 'datapulse', vis: 'public', desc: 'Real-time data engineering platform: streaming ETL, orchestrated pipelines and an analytics layer.', stack: ['Kafka', 'Spark', 'Airflow', 'MinIO', 'DuckDB'] },
       { name: 'CloudOps', repo: 'cloudops', vis: 'public', desc: 'Cloud infrastructure and DevOps observability platform for services, deployments and incidents.', stack: ['Python', 'FastAPI', 'React'] },
       { name: 'QueryX', repo: 'queryx', vis: 'public', desc: 'PostgreSQL performance intelligence: finds slow queries and explains how to fix them.', stack: ['Python', 'PostgreSQL'] },
-      { name: 'Quarry', repo: 'quarry', vis: 'private', wip: true, desc: 'Production RAG over internal docs: hybrid dense + BM25 search, reranking, GraphRAG and grounded answers with checked citations.', stack: ['Python', 'RAG', 'GraphRAG', 'LLMs'] },
     ],
   },
   {
-    id: 'Tier 03', title: 'Full-stack products', note: 'Complete apps, auth to payments',
+    id: 'Tier 03', title: 'More full-stack & AI work', note: 'Code on GitHub',
     items: [
-      { name: 'WorkSpace Pro', repo: 'workspace-pro', vis: 'public', desc: 'Team workspace SaaS with subscriptions and Razorpay payments.', stack: ['React', 'Express', 'Prisma', 'PostgreSQL', 'Razorpay'] },
-      { name: 'CareerBridge', repo: 'careerbridge', vis: 'public', desc: 'Job portal with an applicant tracking system for recruiters and candidates.', stack: ['React', 'TypeScript', 'Express', 'Prisma', 'PostgreSQL'] },
-      { name: 'ConnectSphere', repo: 'connectsphere', vis: 'public', desc: 'Real-time chat and calling platform.', stack: ['React', 'Socket.IO', 'Express', 'PostgreSQL', 'Redis'] },
-      { name: 'LinkNova', repo: 'linknova', vis: 'public', desc: 'URL shortener with link analytics, as a SaaS.', stack: ['React', 'Express', 'Prisma', 'PostgreSQL', 'Redis'] },
-      { name: 'BlogSphere', repo: 'blogsphere', vis: 'public', desc: 'Blogging and publishing platform: rich editor, editorial review, full-text search, analytics, moderation, newsletter and live notifications.', stack: ['React', 'TypeScript', 'Express', 'Prisma', 'PostgreSQL'] },
-      { name: 'Electronic Ecommerce Store', repo: 'Electronic-Ecommerce-Store', vis: 'public', live: 'https://electronic-ecommerce-store-pearl.vercel.app', desc: 'Electronics store with catalogue, cart and checkout flow.', stack: ['MongoDB', 'Express', 'React', 'Node.js'] },
+      { name: 'Electronic Ecommerce Store', repo: 'Electronic-Ecommerce-Store', vis: 'public', desc: 'Electronics store with catalogue, cart and checkout flow.', stack: ['MongoDB', 'Express', 'React', 'Node.js'] },
       { name: 'SocialHub', repo: 'SocialHub', vis: 'public', desc: 'Social media app with auth, posts, image uploads, likes, comments, profiles and follows.', stack: ['React', 'Node.js', 'Express', 'MongoDB'] },
-      { name: 'EduInsight AI', repo: 'eduinsight-ai', vis: 'public', desc: 'AI-powered student academic performance prediction and analytics.', stack: ['Python', 'ML'] },
-    ],
-  },
-  {
-    id: 'Tier 04', title: 'Developer tools & apps', note: 'Small, sharp, shippable',
-    items: [
-      { name: 'DebtLens', repo: 'debtlens', vis: 'private', desc: 'VS Code extension that shows every TODO/FIXME with its real age from git blame, a debt score, owners and a shareable report.', stack: ['TypeScript', 'VS Code API'] },
-      { name: 'EnvGuard', repo: 'envguard', vis: 'private', desc: 'Keeps .env files honest: typed schema validation, drift checks and secret scanning, as one static binary.', stack: ['Go', 'CLI'] },
-      { name: 'GitSight', repo: 'gitsight', vis: 'private', desc: 'Finds risky code from git history: hotspots, bus factor, knowledge risk and hidden coupling, with an HTML report.', stack: ['Python', 'CLI'] },
-      { name: 'Hookline', repo: 'hookline', vis: 'private', desc: 'Local-first webhook catcher: inspect, verify signatures, mock, forward and replay requests.', stack: ['TypeScript', 'React', 'Node.js'] },
-      { name: 'Daystack', repo: 'daystack', vis: 'private', desc: 'Private habit tracker for iOS and Android.', stack: ['Expo', 'React Native', 'TypeScript'] },
-      { name: 'Glowshot', repo: 'glowshot', vis: 'private', desc: 'Paste a screenshot, get a share-ready image, all in the browser.', stack: ['HTML', 'Canvas', 'JavaScript'] },
-    ],
-  },
-  {
-    id: 'Tier 05', title: 'AI, ML & data science', note: 'Models, NLP and analysis',
-    items: [
-      { name: 'AI Resume Analyzer', repo: 'AI-RESUME-ANALYZER', vis: 'public', desc: 'Scores resumes with AI agent concepts, suggests improvements, answers questions in a chatbot and exports reports.', stack: ['Python', 'LLMs', 'Streamlit'] },
-      { name: 'Food Label Analyser', repo: 'FOOD-LABEL-ANALYSER', vis: 'public', desc: 'Reads a food label and explains its ingredients and nutrition.', stack: ['React', 'FastAPI', 'Gemini'] },
-      { name: 'Hate Speech Detection', repo: 'hate-speech-detection', vis: 'public', desc: 'ML content moderation that detects harmful and offensive text (1Stop.ai internship).', stack: ['Python', 'NLP', 'scikit-learn'] },
-      { name: 'Selective News Summarizer', repo: 'Selective-News-Summarizer', vis: 'public', desc: 'AI news summarizer that pulls the key points out of long articles.', stack: ['Python', 'Streamlit', 'LLMs'] },
-      { name: 'GeoVision Pro', repo: 'GeoVision-Pro', vis: 'private', desc: 'Location services app: search, weather, Google Maps, history, favourites and nearby places.', stack: ['Python', 'Streamlit', 'Maps API'] },
       { name: 'Stock Predictor', repo: 'python-stock-predictor', vis: 'public', desc: 'Predicts stock price movement from historical data.', stack: ['Python', 'ML'] },
-      { name: 'Loan Prediction', repo: 'loan-ml-project', vis: 'public', desc: 'Loan approval prediction with logistic regression, preprocessing, encoding and evaluation.', stack: ['Python', 'scikit-learn'] },
       { name: 'COVID-19 Analysis', repo: 'covid-project', vis: 'public', desc: 'Data cleaning, aggregation and visualization of COVID-19 data (iStudio internship).', stack: ['Pandas', 'NumPy', 'Seaborn'] },
-      { name: 'Titanic Survival Prediction', repo: 'Titanic-Survival-Prediction', vis: 'public', desc: 'Survival prediction on the Titanic dataset.', stack: ['Python', 'ML'] },
-      { name: 'DNA Sequence Matcher', repo: 'dna-sequence-matcher', vis: 'public', desc: 'Bioinformatics pattern matching with Rabin-Karp and real-time visualization.', stack: ['Python', 'Algorithms'] },
-      { name: 'Plagiarism Detector', repo: 'plagiarism-detector', vis: 'public', desc: 'Compares texts with Rabin-Karp, highlights matches and generates reports.', stack: ['Python', 'Streamlit'] },
       { name: '8-Queens AI Solver', repo: '8-queens-ai-solver', vis: 'public', desc: 'Backtracking solver with interactive visualization and difficulty levels.', stack: ['Python', 'AI search'] },
+      { name: 'Digital Wallet System', vis: 'none', desc: 'Simulated fintech: transfers, wallets, admin control and transaction tracking.', stack: ['Python', 'SQL'] },
     ],
   },
   {
-    id: 'Tier 06', title: 'Management systems & Python apps', note: 'Databases and CRUD done properly', layout: 'mini',
+    id: 'Tier 04', title: 'Python apps', note: 'Small tools, code on GitHub', layout: 'mini',
     items: [
-      { name: 'Hospital Management Portal', repo: 'Hospital-Management-Portal', vis: 'public', desc: 'Patients, doctors and appointments with full CRUD.', stack: ['Python', 'SQL'] },
-      { name: 'E-Court Pro', repo: 'E-Court-Pro', vis: 'public', desc: 'Case tracking with judge, lawyer, verdict and report records.', stack: ['Python', 'MySQL'] },
-      { name: 'ERP System', repo: 'ERP-SYSTEM', vis: 'public', desc: 'Business operations and resource management on a relational DB.', stack: ['Python', 'DBMS'] },
-      { name: 'SRM Exam Portal', repo: 'Exam-Portal', vis: 'public', desc: 'Online exams with instant results and performance tracking.', stack: ['Streamlit', 'MySQL'] },
-      { name: 'Smart Notes', repo: 'Smart-Notes', vis: 'public', desc: 'Full-featured notes manager.', stack: ['Streamlit', 'MySQL'] },
-      { name: 'Digital Wallet System', vis: 'none', desc: 'Simulated fintech: transfers, wallets, admin control and transaction tracking.', stack: ['Python', 'SQL'] },
       { name: 'Resume Parser', repo: 'python-resume-parser', vis: 'public', desc: 'Extracts structured fields from resumes.', stack: ['Python'] },
       { name: 'Job Tracker', repo: 'python-job-tracker', vis: 'public', desc: 'Tracks job applications in Notion.', stack: ['Python', 'Notion API'] },
       { name: 'Python Chatbot', repo: 'python-chatbot', vis: 'public', desc: 'Conversational chatbot.', stack: ['Python'] },
@@ -97,19 +87,6 @@ const TIERS = [
       { name: 'CRUD Inventory', repo: 'python-crud-inventory', vis: 'public', desc: 'Inventory management with CRUD.', stack: ['Python'] },
       { name: 'File Organizer', repo: 'python-file-organizer', vis: 'public', desc: 'Sorts folders by file type automatically.', stack: ['Python'] },
       { name: 'Python Calculator', repo: 'python-calculator', vis: 'public', desc: 'Calculator application.', stack: ['Python'] },
-    ],
-  },
-  {
-    id: 'Tier 07', title: 'Internship tasks & early work', note: 'Where it started', layout: 'mini',
-    items: [
-      { name: 'Titanic 1 · Dataset Understanding', repo: 'Task-1-KunasaniMandeep', vis: 'private', desc: 'Exploration, structure and summary statistics.', stack: ['Pandas'] },
-      { name: 'Titanic 2 · Data Cleaning', repo: 'Task-2-KunasaniMandeep', vis: 'private', desc: 'Missing values, duplicates and preprocessing.', stack: ['Pandas'] },
-      { name: 'Titanic 3 · EDA', repo: 'Task-3-KunasaniMandeep', vis: 'private', desc: 'Survival trends and class analysis.', stack: ['Pandas'] },
-      { name: 'Titanic 4 · Visualization', repo: 'Task-4-KunasaniMandeep', vis: 'private', desc: 'Charts and visual insights.', stack: ['Matplotlib', 'Seaborn'] },
-      { name: 'Titanic 5 · Survival Model', repo: 'Task-5-KunasaniMandeep', vis: 'private', desc: 'Logistic regression and evaluation.', stack: ['scikit-learn'] },
-      { name: 'Production Release Plan', repo: 'Production-App-Release-Plan', vis: 'private', desc: 'Release and deployment strategy for Smart Notes and GeoVision Pro.', stack: ['Docs'] },
-      { name: 'Data Science Participation', repo: 'Participation-data-science-', vis: 'private', desc: 'Data science program work.', stack: ['Python'] },
-      { name: 'Java Calculator', repo: 'CALCULATOR', vis: 'private', desc: 'Early Java calculator.', stack: ['Java'] },
     ],
   },
 ];
@@ -126,7 +103,7 @@ function card(p, layout) {
   if (p.live) badges.push('<span class="badge badge--live">● live</span>');
   if (p.wip) badges.push('<span class="badge badge--wip">building</span>');
   if (p.vis === 'private') badges.push('<span class="badge badge--private">private</span>');
-  if (p.vis === 'public') badges.push('<span class="badge">public</span>');
+  if (!p.live) badges.push('<span class="badge">code</span>');
 
   const links = [];
   if (p.live) links.push(`<a href="${esc(p.live)}" target="_blank" rel="noopener">live ↗</a>`);
@@ -163,8 +140,7 @@ function renderProjects() {
   const count = f => ALL.filter(f).length;
   document.getElementById('cAll').textContent = ALL.length;
   document.getElementById('cLive').textContent = count(p => p.live);
-  document.getElementById('cPublic').textContent = count(p => p.vis === 'public');
-  document.getElementById('cPrivate').textContent = count(p => p.vis === 'private');
+  document.getElementById('cCode').textContent = count(p => !p.live);
   document.getElementById('statProjects').dataset.count = ALL.length;
 }
 
@@ -174,7 +150,7 @@ function applyFilter() {
   document.querySelectorAll('[data-tier]').forEach(tier => {
     let any = 0;
     tier.querySelectorAll('.card').forEach(c => {
-      const okF = filter === 'all' || (filter === 'live' ? c.dataset.live === '1' : c.dataset.vis === filter);
+      const okF = filter === 'all' || (filter === 'live' ? c.dataset.live === '1' : c.dataset.live === '0');
       const okQ = !query || c.dataset.q.includes(query);
       const ok = okF && okQ;
       c.hidden = !ok; if (ok) { any++; shown++; c.classList.add('is-in'); }
