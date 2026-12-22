@@ -3,34 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mandeep Kunasani · AI & Full-Stack Engineer</title>
-  <meta name="claude:search" content="Personal portfolio website of a computer science student and AI and full-stack engineer. Visitors browse ranked software projects with live, public and private filters, research, internships, education and contact details. Warm terracotta hero with a large serif name and portrait, cream editorial sections, a short loading screen and a terminal-style contact card.">
-  <meta name="description" content="Mandeep Kunasani, B.Tech CSE at SRM IST Chennai. AI/ML, full-stack and systems engineering projects, internships, and an ITherm 2027 abstract accepted for research on AI data-center cooling.">
-  <meta name="theme-color" content="#c4532a">
-  <meta property="og:title" content="Mandeep Kunasani · AI & Full-Stack Engineer">
-  <meta property="og:description" content="Projects, internships, research and contact.">
+  <title>Mandeep Kunasani · AI & Full-Stack Developer</title>
+  <meta name="claude:search" content="Personal portfolio website of a computer science student and AI and full-stack developer. Visitors see a cinematic dark hero with a large serif name and portrait, a voice intro, an at-a-glance strip with resume download and quick contact, featured case studies with live site screenshots, ranked projects with filters and search, internships, research, education, and a built-in AI assistant that answers questions by text or voice.">
+  <meta name="description" content="Mandeep Kunasani, B.Tech CSE at SRM IST Chennai. AI/ML and full-stack developer: 14 live projects, 5 internships, CGPA 8.7, and an ITherm 2027 abstract accepted. Open to internships and SDE roles.">
+  <meta name="theme-color" content="#0d0a08">
+  <meta property="og:title" content="Mandeep Kunasani · AI & Full-Stack Developer">
+  <meta property="og:description" content="Live projects, internships, research and contact. Open to internships and SDE roles.">
   <meta property="og:image" content="mandeep-og.jpg">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23c4532a'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='28' fill='%23fff4ea'%3EMK%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23e9a24c'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='monospace' font-weight='700' font-size='24' fill='%230d0a08'%3EMK%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="mandeep.webp">
+  <link rel="preload" as="image" href="portrait-1000.webp" imagesrcset="portrait-600.webp 600w, portrait-1000.webp 1000w" imagesizes="(max-width: 980px) 88vw, 540px">
   <link rel="stylesheet" href="style.css">
-  <noscript><style>.boot{display:none}body.is-booting{overflow:auto}.reveal{opacity:1;transform:none}</style></noscript>
+  <noscript><style>.boot{display:none}body.is-booting{overflow:auto}.reveal,.hero__fade,.hero__photo,.hero__mark{opacity:1;transform:none}.hero .ln span{transform:none}</style></noscript>
 </head>
 <body class="is-booting">
+<div class="grain" aria-hidden="true"></div>
 
 <!-- ============ INTRO ============ -->
 <div class="boot" id="boot" aria-hidden="true">
-  <div class="boot__top mono"><span>// portfolio</span><span class="boot__ver">chennai, india</span></div>
+  <div class="boot__top mono"><span>Portfolio · 2026</span><span>Chennai, India</span></div>
   <div class="boot__center">
-    <div class="boot__name">Mandeep <em>Kunasani</em></div>
+    <div class="boot__name"><span>Mandeep <em>Kunasani</em></span></div>
     <p class="mono boot__role">AI &amp; full-stack developer</p>
   </div>
   <div class="boot__bottom">
-    <div class="boot__status mono"><span id="bootLine">loading</span><span><span id="bootPct">0</span>%</span></div>
-    <div class="boot__bar"><i id="bootBar"></i></div>
-    <button class="boot__skip mono" id="bootSkip" type="button">skip</button>
+    <div class="boot__pct"><span id="bootPct">0</span><small>%</small></div>
+    <div class="boot__meta">
+      <div class="boot__status mono"><span id="bootLine">loading</span><span>mk.portfolio</span></div>
+      <div class="boot__bar"><i id="bootBar"></i></div>
+      <button class="boot__skip mono" id="bootSkip" type="button">skip intro</button>
+    </div>
   </div>
 </div>
 
@@ -38,9 +42,9 @@
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="nav">
-  <a href="#top" class="nav__logo"><i></i>Mandeep Kunasani</a>
-  <nav class="nav__links mono" id="navLinks" aria-label="Main">
-    <a href="#stack">About</a>
+  <a href="#top" class="nav__logo"><b>MK</b><span>Mandeep Kunasani</span></a>
+  <nav class="nav__links" id="navLinks" aria-label="Main">
+    <a href="#about">About</a>
     <a href="#experience">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#research">Research</a>
@@ -49,59 +53,83 @@
   </nav>
   <div class="nav__right">
     <span class="nav__clock mono" id="clock">Chennai · --:-- IST</span>
-    <a class="pill" href="Mandeep_Kunasani_Resume.pdf" download>Resume</a>
+    <a class="pill pill--gold" href="Mandeep_Kunasani_Resume.pdf" download>Résumé ↓</a>
     <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
   </div>
 </header>
+
+<nav class="rail" id="rail" aria-label="Sections">
+  <a href="#about">01 About<i></i></a>
+  <a href="#experience">02 Experience<i></i></a>
+  <a href="#projects">03 Projects<i></i></a>
+  <a href="#research">04 Research<i></i></a>
+  <a href="#education">05 Education<i></i></a>
+  <a href="#contact">06 Contact<i></i></a>
+</nav>
 
 <main id="top">
 
   <!-- ============ HERO ============ -->
   <section class="hero">
-    <div class="hero__floor" aria-hidden="true"></div>
-    <div class="hero__text reveal">
-      <p class="eyebrow mono">// AI &amp; full-stack developer</p>
-      <h1 class="hero__name">Mandeep <em>Kunasani</em></h1>
-      <p class="hero__tag">Building <em id="typed">intelligent</em> systems and the products that run on them.</p>
-      <p class="hero__lede">
-        B.Tech CSE student at SRM Institute of Science and Technology, Chennai. I build across AI/ML,
-        full-stack web and backend systems, from an AI + IoT aquaculture platform to a school website
-        and ERP built for real use, plus research on predictive cooling for AI data centers.
+    <div class="hero__beam" aria-hidden="true"></div>
+    <div class="hero__mark" aria-hidden="true">MANDEEP</div>
+
+    <div class="hero__text">
+      <p class="eyebrow mono hero__fade">B.Tech CSE · SRM IST, Chennai</p>
+      <h1 class="hero__name"><span class="ln"><span>Mandeep</span></span><span class="ln"><span><em>Kunasani</em></span></span></h1>
+      <p class="hero__role hero__fade">AI &amp; Full-Stack Developer<br>building <span id="typed">intelligent</span> products.</p>
+      <p class="hero__lede hero__fade">
+        I build across AI/ML, full-stack web and backend systems: an AI + IoT aquaculture platform,
+        a live school website and ERP with GPS bus tracking, and research on predictive cooling for AI data centers.
       </p>
-      <div class="hero__meta mono">
-        <span>Chennai, India</span>
-        <span><i class="dot"></i>Open to internships &amp; SDE roles</span>
-        <span>B.Tech CSE · 2028</span>
+      <div class="hero__cta hero__fade">
+        <a class="btn btn--gold" href="#projects">See my work <span>↓</span></a>
+        <a class="btn btn--line" href="Mandeep_Kunasani_Resume.pdf" download>Download résumé</a>
+        <a class="btn btn--link" href="#contact">Say hello</a>
       </div>
-      <div class="hero__cta">
-        <a class="btn btn--light" href="#projects">View projects <span>→</span></a>
-        <a class="btn btn--ghost" href="https://github.com/mandeepkunasani" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn btn--ghost" href="https://www.linkedin.com/in/mandeep-kunasani-049171403" target="_blank" rel="noopener">LinkedIn</a>
-      </div>
+      <button class="voice hero__fade" id="voiceIntro" type="button" aria-pressed="false">
+        <span class="voice__icon">
+          <svg class="voice__play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+          <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
+        </span>
+        <span class="voice__txt"><span id="voiceLabel">Hear my 30-second intro</span><small>voice · English</small></span>
+      </button>
     </div>
 
-    <div class="hero__photo reveal">
-      <div class="photo">
-        <div class="photo__arch"></div>
-        <img src="mandeep.webp" alt="Mandeep Kunasani" width="760" height="995" fetchpriority="high">
-        <div class="photo__card mono" aria-hidden="true">
-          <span class="c1">const</span> mandeep = {<br>
-          &nbsp;&nbsp;stack: <span class="c2">"AI · full-stack"</span>,<br>
-          &nbsp;&nbsp;shipping: <span class="c3">true</span><br>}
-        </div>
-        <div class="photo__tag mono">SRM IST · CSE</div>
-      </div>
+    <div class="hero__photo">
+      <img src="portrait-1000.webp" srcset="portrait-600.webp 600w, portrait-1000.webp 1000w" sizes="(max-width: 980px) 88vw, 540px"
+           alt="Portrait of Mandeep Kunasani" width="1000" height="1254" fetchpriority="high">
+      <div class="hero__chip hero__chip--a"><i class="dot"></i><b>Open to work</b><small>internships · SDE</small></div>
+      <div class="hero__chip hero__chip--b"><b>14</b><small>live projects</small></div>
+      <div class="hero__chip hero__chip--c"><b>ITherm 2027</b><small>abstract accepted</small></div>
     </div>
-    <a class="hero__scroll mono" href="#stack">scroll</a>
+
+    <div class="hero__foot" aria-hidden="true">
+      <span>01 · Intro</span>
+      <span class="scrub"><b></b><i style="left:0"></i><i style="left:20%"></i><i style="left:40%"></i><i style="left:60%"></i><i style="left:80%"></i><i style="left:100%"></i></span>
+      <span>Scroll</span>
+    </div>
   </section>
 
-  <!-- stats strip -->
-  <div class="stats">
-    <div class="stat"><b data-count="0" id="statProjects">0</b><span>projects</span></div>
-    <div class="stat"><b data-count="4">0</b><span>internships</span></div>
-    <div class="stat"><b data-count="8.7" data-dec="1">0</b><span>CGPA out of 10</span></div>
-    <div class="stat"><b data-count="1">0</b><span>ITherm 2027 abstract accepted</span></div>
-  </div>
+  <!-- ============ AT A GLANCE ============ -->
+  <section class="glance" aria-label="At a glance">
+    <div class="glance__in">
+      <div class="stat"><b><span data-count="14" id="statLive">0</span></b><span>live projects</span></div>
+      <div class="stat"><b><span data-count="0" id="statProjects">0</span><sup>+</sup></b><span>projects shipped</span></div>
+      <div class="stat"><b><span data-count="5">0</span></b><span>internships</span></div>
+      <div class="stat"><b><span data-count="8.7" data-dec="1">0</span></b><span>CGPA · out of 10</span></div>
+      <div class="hire">
+        <p><b>Hiring for an internship or SDE role?</b> Everything you need is one click away.</p>
+        <div class="hire__btns">
+          <a class="is-main" href="Mandeep_Kunasani_Resume.pdf" download>Résumé (PDF) ↓</a>
+          <a href="mailto:mandeepkunasani@gmail.com?subject=Opportunity%20for%20Mandeep%20Kunasani">Email me</a>
+          <a href="https://wa.me/919573462444?text=Hi%20Mandeep%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">WhatsApp</a>
+          <a href="https://www.linkedin.com/in/mandeep-kunasani-049171403" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/mandeepkunasani" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- skill marquee -->
   <div class="marquee" aria-label="Skills">
@@ -109,100 +137,123 @@
     <div class="marquee__row marquee__row--rev" id="marqueeB"></div>
   </div>
 
-  <!-- ============ STACK MAP ============ -->
-  <section id="stack" class="section">
-    <div class="section__head reveal">
-      <span class="eyebrow mono">// 01 · about</span>
-      <h2>What I work with</h2>
-      <p>Four layers I work across, and the tools I reach for in each.</p>
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="section section--light">
+    <div class="sec-head reveal">
+      <span class="sec-head__no">01 · About</span>
+      <h2>Code that <em>ships</em>, and keeps running.</h2>
     </div>
-    <div class="nodes">
-      <article class="node glass reveal">
-        <span class="node__id mono">// NODE 01</span>
-        <h3>AI &amp; Machine Learning</h3>
-        <p>Models that forecast, detect and read: LSTM forecasting, YOLO vision and NLP.</p>
-        <div class="chips"><i>Python</i><i>PyTorch</i><i>scikit-learn</i><i>YOLO</i><i>LSTM</i><i>NLP</i><i>LLMs / RAG</i></div>
-      </article>
-      <article class="node glass reveal">
-        <span class="node__id mono">// NODE 02</span>
-        <h3>Backend &amp; Data</h3>
-        <p>APIs, queues and databases: REST services, event streams and SQL.</p>
-        <div class="chips"><i>FastAPI</i><i>Express</i><i>Go</i><i>PostgreSQL</i><i>MySQL</i><i>Redis</i><i>Kafka</i></div>
-      </article>
-      <article class="node glass reveal">
-        <span class="node__id mono">// NODE 03</span>
-        <h3>Frontend &amp; Product</h3>
-        <p>Interfaces people use every day: dashboards, portals and mobile apps.</p>
-        <div class="chips"><i>React</i><i>TypeScript</i><i>JavaScript</i><i>Streamlit</i><i>Expo</i><i>HTML / CSS</i></div>
-      </article>
-      <article class="node glass reveal">
-        <span class="node__id mono">// NODE 04</span>
-        <h3>Systems &amp; Deploy</h3>
-        <p>Getting it live and keeping it observable, on solid CS fundamentals.</p>
-        <div class="chips"><i>Render</i><i>Vercel</i><i>Neon</i><i>Docker</i><i>Git</i><i>ESP32 / IoT</i><i>Java · C · C++</i></div>
-      </article>
+    <div class="about">
+      <div class="reveal">
+        <p class="about__lead">I like problems with a real person on the other end: a <em>school</em> tracking its buses, a <em>farmer</em> watching pond water, a <em>data center</em> running hot.</p>
+        <p class="about__body">
+          I'm a B.Tech Computer Science student at SRM Institute of Science and Technology, Chennai.
+          I take projects from idea to a deployed product: the model, the API, the database and the interface people actually use.
+          Fourteen of my projects are live right now, and I've completed five internships across data science, web and full-stack development.
+        </p>
+        <dl class="about__facts">
+          <div><dt>Based in</dt><dd>Chennai, India</dd></div>
+          <div><dt>Graduating</dt><dd>June 2028 · B.Tech CSE</dd></div>
+          <div><dt>Focus</dt><dd>AI/ML · full-stack · systems</dd></div>
+          <div><dt>Looking for</dt><dd>Internships &amp; SDE roles</dd></div>
+        </dl>
+      </div>
+      <div class="nodes">
+        <article class="node reveal">
+          <span class="node__id">AI &amp; ML</span>
+          <h3>Models that predict and see</h3>
+          <p>Forecasting, computer vision and language models.</p>
+          <div class="chips"><i>Python</i><i>PyTorch</i><i>scikit-learn</i><i>YOLO</i><i>LSTM</i><i>NLP</i><i>LLMs / RAG</i></div>
+        </article>
+        <article class="node reveal">
+          <span class="node__id">Backend &amp; data</span>
+          <h3>APIs, queues, databases</h3>
+          <p>REST services, event streams and SQL.</p>
+          <div class="chips"><i>FastAPI</i><i>Express</i><i>Go</i><i>PostgreSQL</i><i>MySQL</i><i>Redis</i><i>Kafka</i></div>
+        </article>
+        <article class="node reveal">
+          <span class="node__id">Frontend</span>
+          <h3>Interfaces people use</h3>
+          <p>Dashboards, portals and mobile apps.</p>
+          <div class="chips"><i>React</i><i>TypeScript</i><i>JavaScript</i><i>Streamlit</i><i>Expo</i><i>HTML / CSS</i></div>
+        </article>
+        <article class="node reveal">
+          <span class="node__id">Ship &amp; run</span>
+          <h3>Live and observable</h3>
+          <p>Deploys on solid CS fundamentals.</p>
+          <div class="chips"><i>Render</i><i>Vercel</i><i>Netlify</i><i>Neon</i><i>Docker</i><i>Git</i><i>Java · C · C++</i></div>
+        </article>
+      </div>
     </div>
   </section>
 
   <!-- ============ EXPERIENCE ============ -->
-  <section id="experience" class="section">
-    <div class="section__head reveal">
-      <span class="eyebrow mono">// 02 · experience</span>
+  <section id="experience" class="section section--paper">
+    <div class="sec-head reveal">
+      <span class="sec-head__no">02 · Experience</span>
       <h2>Where I've <em>worked</em></h2>
+      <p>Five completed internships across data science, web development and full-stack development.</p>
     </div>
     <ol class="timeline">
       <li class="reveal">
         <span class="timeline__date mono">Jun – Jul 2026</span>
-        <div class="glass timeline__card">
-          <h3>Web Development Intern <em>· Yinolite Solution</em></h3>
-          <p>Built and maintained web pages during a one-month web development internship.</p>
+        <div class="timeline__card">
+          <h3>Full Stack Development Intern <em>· CodeAlpha</em></h3>
+          <p>Completed CodeAlpha's virtual full stack development internship.</p>
+          <span class="tag">Virtual</span><span class="tag">Full stack</span>
         </div>
       </li>
       <li class="reveal">
         <span class="timeline__date mono">Jun – Jul 2026</span>
-        <div class="glass timeline__card">
-          <h3>Full Stack Development Intern <em>· CodeAlpha (virtual)</em></h3>
-          <p>Completed the one-month virtual full stack development internship program.</p>
+        <div class="timeline__card">
+          <h3>Web Development Intern <em>· Yinolite Solution</em></h3>
+          <p>Built and maintained web pages during a web development internship.</p>
+          <span class="tag">Web development</span>
         </div>
       </li>
       <li class="reveal">
         <span class="timeline__date mono">Feb – May 2026</span>
-        <div class="glass timeline__card">
-          <h3>Data Science Intern <em>· iStudio</em></h3>
-          <p>COVID-19 data analysis and visualization on real-world datasets, plus web development work.</p>
+        <div class="timeline__card">
+          <h3>Data Science &amp; Web Development Intern <em>· iStudio</em></h3>
+          <p>Data analysis and visualization on real-world datasets, plus web development work.</p>
+          <span class="tag">Data science</span><span class="tag">Web development</span>
+        </div>
+      </li>
+      <li class="reveal">
+        <span class="timeline__date mono">Completed</span>
+        <div class="timeline__card">
+          <h3>Data Science Intern <em>· Skillumni</em></h3>
+          <p>Completed a data science internship with Skillumni.</p>
+          <span class="tag">Data science</span>
         </div>
       </li>
       <li class="reveal">
         <span class="timeline__date mono">Mar – Apr 2025</span>
-        <div class="glass timeline__card">
-          <h3>Data Science Intern <em>· 1Stop.ai (IIT program)</em></h3>
-          <p>Built hate speech detection with machine learning; hands-on NLP and model building.</p>
-        </div>
-      </li>
-      <li class="reveal">
-        <span class="timeline__date mono">more programs</span>
-        <div class="glass timeline__card">
-          <h3>Training &amp; virtual programs</h3>
-          <p>Data science and web development programs with Skillumni, BSERC, Upskill Campus, ScholarX, Decode Labs and Internshala.</p>
+        <div class="timeline__card">
+          <h3>Data Science Intern <em>· OneStop AI (1Stop.ai)</em></h3>
+          <p>Data science internship through an IIT program: hands-on machine learning and NLP model building.</p>
+          <span class="tag">IIT program</span><span class="tag">Data science</span>
         </div>
       </li>
     </ol>
   </section>
 
   <!-- ============ PROJECTS ============ -->
-  <section id="projects" class="section">
-    <div class="section__head reveal">
-      <span class="eyebrow mono">// 03 · projects</span>
-      <h2>What I've <em>built</em></h2>
-      <p>Live projects first, ranked by how polished each deployed site is, then the rest of my public GitHub work. Some demos run on free hosting and can take up to a minute to wake up.</p>
+  <section id="projects" class="section section--dark">
+    <div class="sec-head reveal">
+      <span class="sec-head__no">03 · Projects</span>
+      <h2>Selected <em>work</em></h2>
+      <p>Three I'd show first, then every live project ranked by how polished the deployed site is, then more of my public GitHub work. Some demos run on free hosting and can take up to a minute to wake up.</p>
     </div>
+
+    <div id="featured" class="featured"></div>
 
     <div class="toolbar reveal">
       <div class="filters" aria-label="Filter projects">
         <button class="filter is-on" data-filter="all" type="button">All <span id="cAll"></span></button>
         <button class="filter" data-filter="live" type="button">Live demo <span id="cLive"></span></button>
         <button class="filter" data-filter="code" type="button">Code only <span id="cCode"></span></button>
-              </div>
+      </div>
       <label class="search mono">
         <span aria-hidden="true">⌕</span>
         <input id="search" type="search" placeholder="search name or stack…" autocomplete="off" aria-label="Search projects">
@@ -210,53 +261,58 @@
     </div>
 
     <div id="tiers"></div>
-    <p class="empty mono" id="empty" hidden>no match // try another word</p>
+    <p class="empty mono" id="empty" hidden>No match. Try another word.</p>
   </section>
 
   <!-- ============ RESEARCH ============ -->
-  <section id="research" class="section">
-    <div class="section__head reveal">
-      <span class="eyebrow mono">// 04 · research</span>
+  <section id="research" class="section section--light">
+    <div class="sec-head reveal">
+      <span class="sec-head__no">04 · Research</span>
       <h2>Research</h2>
     </div>
-    <article class="paper glass reveal">
-      <div class="paper__meta mono">
-        <span class="badge badge--live">Abstract accepted</span>
-        <span>ITherm 2027 · abstract ITherm27-323</span>
-        <span>full paper in preparation</span>
+    <article class="paper reveal">
+      <div>
+        <div class="paper__meta mono">
+          <span class="badge badge--live">Abstract accepted</span>
+          <span>ITherm 2027 · ITherm27-323</span>
+        </div>
+        <h3>Workload-Aware Predictive Control of Liquid Cooling Systems for AI Data Centers</h3>
+        <p>
+          AI training racks heat up in bursts that reactive cooling answers too late. This work forecasts GPU workload
+          with an LSTM and uses the forecast to drive the coolant distribution unit ahead of the heat, tested on a simulated
+          GPU thermal and coolant-loop model built in Python and compared against baseline controllers.
+        </p>
+        <div class="chips"><i>Python</i><i>LSTM forecasting</i><i>PyTorch</i><i>Thermal simulation</i><i>Control systems</i></div>
+        <p class="paper__co mono">Co-author: Hansika Sharon · SRM IST, CSE</p>
       </div>
-      <h3>Workload-Aware Predictive Control of Liquid Cooling Systems for AI Data Centers</h3>
-      <p>
-        AI training racks heat up in bursts that reactive cooling answers too late. This work forecasts GPU workload
-        with an LSTM and uses the forecast to drive the coolant distribution unit ahead of the heat, tested on a simulated
-        GPU thermal and coolant-loop model built in Python and compared against baseline controllers.
-      </p>
-      <div class="chips"><i>Python</i><i>LSTM forecasting</i><i>PyTorch</i><i>Thermal simulation</i><i>Control systems</i></div>
-      <p class="paper__co mono">co-author: Hansika Sharon · SRM IST, CSE</p>
+      <div class="paper__side">
+        <div><b>Abstract</b><span>accepted at ITherm 2027</span></div>
+        <div><b>Full paper</b><span>in preparation</span></div>
+      </div>
     </article>
   </section>
 
   <!-- ============ EDUCATION + ACTIVITIES ============ -->
-  <section id="education" class="section">
-    <div class="section__head reveal">
-      <span class="eyebrow mono">// 05 · education &amp; activities</span>
-      <h2>Education</h2>
+  <section id="education" class="section section--paper">
+    <div class="sec-head reveal">
+      <span class="sec-head__no">05 · Education</span>
+      <h2>Education &amp; <em>activities</em></h2>
     </div>
     <div class="edu">
-      <article class="glass edu__card edu__card--main reveal">
+      <article class="edu__card edu__card--main reveal">
         <span class="mono edu__when">2024 – 2028 · expected June 2028</span>
         <h3>SRM Institute of Science and Technology, Chennai</h3>
         <p>B.Tech, Computer Science and Engineering (Core)</p>
         <div class="edu__score"><b>8.7</b><span>/ 10 CGPA</span></div>
         <p class="edu__course mono">DSA · DBMS · OOP · Operating Systems</p>
       </article>
-      <article class="glass edu__card reveal">
+      <article class="edu__card reveal">
         <span class="mono edu__when">2022 – 2024</span>
         <h3>Sri Chaitanya College, Vijayawada</h3>
         <p>Class XII</p>
         <div class="edu__score"><b>85</b><span>%</span></div>
       </article>
-      <article class="glass edu__card reveal">
+      <article class="edu__card reveal">
         <span class="mono edu__when">2022</span>
         <h3>KKR Gowtham School, Gudivada</h3>
         <p>Class X</p>
@@ -264,25 +320,26 @@
       </article>
     </div>
 
-    <div class="acts">
-      <article class="glass act reveal">
-        <span class="node__id mono">// hackathons</span>
+    <div class="acts" id="participations">
+      <article class="act reveal">
+        <span class="node__id">Hackathons &amp; participations</span>
         <ul>
           <li><b>Sharpathon Hackathon</b> qualified for Round 2 (chatbot development)</li>
           <li><b>Founders Club Hackathon</b> chatbot solution</li>
           <li><b>Sentinels Hackathon</b> and <b>Code Craft Challenge</b> participant</li>
+          <!-- more participations go here -->
         </ul>
       </article>
-      <article class="glass act reveal">
-        <span class="node__id mono">// tech societies</span>
+      <article class="act reveal">
+        <span class="node__id">Tech societies</span>
         <ul>
           <li><b>PLACV's</b> member, SRM</li>
           <li><b>GDC</b> Game Development Club</li>
           <li><b>ACM Student Chapter</b> SRM</li>
         </ul>
       </article>
-      <article class="glass act reveal">
-        <span class="node__id mono">// leadership &amp; volunteering</span>
+      <article class="act reveal">
+        <span class="node__id">Leadership &amp; volunteering</span>
         <ul>
           <li><b>TechNGlobal</b> Campus Ambassador, with a Letter of Recommendation</li>
           <li><b>She Can Foundation</b> and <b>Naye Pankh Foundation</b> fundraising volunteer</li>
@@ -293,15 +350,19 @@
   </section>
 
   <!-- ============ CONTACT ============ -->
-  <section id="contact" class="section">
-    <div class="contact glass reveal">
-      <div class="contact__left">
-        <span class="eyebrow mono">// 06 · contact</span>
-        <h2>Let's build something <em>real</em>.</h2>
-        <p>Internships, SDE roles, research or a project idea. Reach me any way below.</p>
-        <a class="btn btn--light" href="mailto:mandeepkunasani@gmail.com">Say hello <span>→</span></a>
+  <section id="contact" class="section section--dark">
+    <div class="contact">
+      <div class="contact__left reveal">
+        <span class="sec-head__no" style="color:var(--amber);display:inline-block">06 · Contact</span>
+        <h2>Let's build something <em>real.</em></h2>
+        <p>Internships, SDE roles, research or a project idea.</p>
+        <div class="contact__actions">
+          <a class="btn btn--gold" href="mailto:mandeepkunasani@gmail.com?subject=Hello%20Mandeep">Say hello <span>→</span></a>
+          <button class="btn btn--line" type="button" id="copyEmail">Copy email</button>
+          <a class="btn btn--line" href="https://wa.me/919573462444?text=Hi%20Mandeep%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">WhatsApp</a>
+        </div>
       </div>
-      <div class="term mono" aria-label="Contact details">
+      <div class="term mono reveal" aria-label="Contact details">
         <div class="term__bar"><i></i><i></i><i></i><span>~/contact</span></div>
         <p><span class="k">$</span> whoami</p>
         <p class="o">mandeep kunasani · chennai, india</p>
@@ -320,18 +381,50 @@
 </main>
 
 <footer class="footer">
+  <div class="footer__big" aria-hidden="true">Mandeep <em>Kunasani</em></div>
   <div class="footer__credit">
-    <span class="mono footer__label">// credits</span>
+    <span class="mono footer__label">Credits</span>
     <p>Developed by <b>Mandeep Kunasani</b></p>
   </div>
   <div class="footer__support mono">
-    <span>support</span>
+    <span>Support</span>
     <a href="mailto:mandeepkunasani@gmail.com">mandeepkunasani@gmail.com</a>
     <a href="tel:+919573462444">+91 95734 62444</a>
   </div>
-  <a href="#top" class="footer__top mono">↑ top</a>
+  <a href="#top" class="footer__top mono">↑ Top</a>
 </footer>
 
+<!-- ============ AI ASSISTANT ============ -->
+<button class="bot-fab" id="botFab" type="button" aria-controls="bot" aria-expanded="false">
+  <span class="av"><img src="portrait-600.webp" alt="" width="38" height="38"></span>
+  <span class="bot-fab__txt">Ask my AI<small>text or voice</small></span>
+</button>
+<section class="bot" id="bot" role="dialog" aria-label="Ask Mandeep's AI assistant" aria-hidden="true">
+  <header class="bot__head">
+    <span class="av"><img src="portrait-600.webp" alt="" width="38" height="38"></span>
+    <div class="bot__title"><b>Mandeep's AI assistant</b><span>Projects · skills · hiring</span></div>
+    <button class="bot__icon" id="botSpeak" type="button" aria-pressed="false" title="Read answers aloud" aria-label="Read answers aloud">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
+    </button>
+    <button class="bot__icon" id="botClose" type="button" aria-label="Close assistant">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </header>
+  <div class="bot__log" id="botLog" aria-live="polite"></div>
+  <div class="bot__sugg" id="botSugg"></div>
+  <form class="bot__form" id="botForm" autocomplete="off">
+    <input id="botInput" type="text" placeholder="Ask me anything about Mandeep…" aria-label="Your question">
+    <button class="bot__icon bot__mic" id="botMic" type="button" aria-label="Ask by voice" title="Ask by voice">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg>
+    </button>
+    <button class="bot__icon bot__send" type="submit" aria-label="Send">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </button>
+  </form>
+  <p class="bot__note">Answers come from this portfolio. For anything else, email Mandeep.</p>
+</section>
+
+<div class="toast mono" id="toast" role="status" aria-live="polite"></div>
 <script src="script.js"></script>
 </body>
 </html>
