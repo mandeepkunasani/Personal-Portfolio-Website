@@ -14,9 +14,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="portrait-1000.webp" imagesrcset="portrait-600.webp 600w, portrait-1000.webp 1000w" imagesizes="(max-width: 980px) 80vw, 430px">
+  <link rel="preload" as="image" href="hero-cut-1000.webp" imagesrcset="hero-cut-640.webp 640w, hero-cut-1000.webp 1000w" imagesizes="(max-width: 1100px) 86vw, 560px">
   <link rel="stylesheet" href="style.css">
-  <noscript><style>.boot{display:none}body.is-booting{overflow:auto}.reveal,.hero__fade,.hero__photo,.hero__mark{opacity:1;transform:none}.hero .ln span{transform:none}</style></noscript>
+  <noscript><style>.boot{display:none}body.is-booting{overflow:auto}.reveal,.hero__fade,.hero__stage,.hero__mark{opacity:1;transform:none}.hero .ln span{transform:none}</style></noscript>
 </head>
 <body class="is-booting">
 <div class="grain" aria-hidden="true"></div>
@@ -75,19 +75,10 @@
     <div class="hero__beam" aria-hidden="true"></div>
     <div class="hero__mark" aria-hidden="true">MANDEEP</div>
 
-    <div class="hero__text">
+    <div class="hero__left">
       <p class="eyebrow mono hero__fade">B.Tech CSE · SRM IST, Chennai</p>
       <h1 class="hero__name"><span class="ln"><span>Mandeep</span></span><span class="ln"><span><em>Kunasani</em></span></span></h1>
       <p class="hero__role hero__fade">AI &amp; Full-Stack Developer who ships <span id="typed">intelligent</span> products.</p>
-      <p class="hero__lede hero__fade">
-        14 live products, 8 internships and an ITherm 2027 research abstract. I take ideas from model to API to the
-        interface people use, like a school ERP with live GPS bus tracking and an AI + IoT platform for fish farmers.
-      </p>
-      <div class="hero__cta hero__fade">
-        <a class="btn btn--gold" href="#projects">See my work <span>↓</span></a>
-        <a class="btn btn--line" href="Mandeep_Kunasani_Resume.pdf" download>Download résumé</a>
-        <a class="btn btn--link" href="#contact">Say hello</a>
-      </div>
       <div class="hero__social hero__fade">
         <a href="https://www.linkedin.com/in/mandeep-kunasani-049171403" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg><span>LinkedIn</span></a>
         <a href="https://github.com/mandeepkunasani" target="_blank" rel="noopener" aria-label="GitHub profile"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.8 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg><span>GitHub</span></a>
@@ -95,12 +86,23 @@
       </div>
     </div>
 
-    <div class="hero__photo">
-      <img src="portrait-1000.webp" srcset="portrait-600.webp 600w, portrait-1000.webp 1000w" sizes="(max-width: 980px) 80vw, 430px"
-           alt="Portrait of Mandeep Kunasani" width="1000" height="1333" fetchpriority="high">
+    <div class="hero__stage">
+      <img class="hero__cut" src="hero-cut-1000.webp" srcset="hero-cut-640.webp 640w, hero-cut-1000.webp 1000w" sizes="(max-width: 1100px) 86vw, 560px"
+           alt="Portrait of Mandeep Kunasani" width="1000" height="1254" fetchpriority="high">
       <div class="hero__chip hero__chip--a"><i class="dot"></i><b>Open to work</b><small>internships · SDE</small></div>
       <div class="hero__chip hero__chip--b"><b>14</b><small>live projects</small></div>
       <div class="hero__chip hero__chip--c"><b>ITherm 2027</b><small>abstract accepted</small></div>
+    </div>
+
+    <div class="hero__right">
+      <p class="hero__lede hero__fade">
+        14 live products, 8 internships and an ITherm 2027 research abstract. I take ideas from model to API to the
+        interface people use, like a school ERP with live GPS bus tracking and an AI + IoT platform for fish farmers.
+      </p>
+      <div class="hero__cta hero__fade">
+        <a class="btn btn--gold" href="#projects">See my work <span>↓</span></a>
+        <a class="btn btn--line" href="Mandeep_Kunasani_Resume.pdf" download>Download résumé</a>
+      </div>
     </div>
 
     <div class="hero__foot" aria-hidden="true">
