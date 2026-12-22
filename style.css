@@ -265,6 +265,8 @@ ul,ol{list-style:none}
 .timeline__card p{margin-top:6px;font-size:14.5px;color:var(--ink-2)}
 .timeline__top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
 .cert{flex:none;font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:4px 10px;border-radius:99px;color:#1f7a45;background:rgba(31,122,69,.08);border:1px solid rgba(31,122,69,.3);white-space:nowrap}
+.cert--next{color:var(--clay);background:rgba(196,83,42,.08);border-color:rgba(196,83,42,.3)}
+.timeline__card--next{border-style:dashed;border-color:rgba(196,83,42,.45)}
 .sub-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;margin:clamp(56px,8vw,90px) 0 22px;padding-bottom:16px;border-bottom:1px solid var(--line)}
 .sub-head h3{font-family:var(--serif);font-weight:400;font-size:clamp(32px,3.6vw,48px);letter-spacing:-.015em}
 .sub-head h3 em{color:var(--clay)}
