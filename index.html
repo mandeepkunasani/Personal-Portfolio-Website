@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mandeep Kunasani · AI & Full-Stack Developer</title>
-  <meta name="claude:search" content="Personal portfolio website of a computer science student and AI and full-stack developer. Visitors see a cinematic dark hero with a large serif name and portrait, a voice intro, an at-a-glance strip with resume download and quick contact, featured case studies with live site screenshots, ranked projects with filters and search, internships, research, education, and a built-in AI assistant that answers questions by text or voice.">
+  <meta name="claude:search" content="Personal portfolio website of a computer science student and AI and full-stack developer. Visitors see a cinematic dark hero with a large serif name and portrait, an at-a-glance strip with resume download and quick contact, featured case studies with live site screenshots, ranked projects with filters and search, internships, research, education, and a built-in AI assistant that answers questions.">
   <meta name="description" content="Mandeep Kunasani, B.Tech CSE at SRM IST Chennai. AI/ML and full-stack developer: 14 live projects, 5 internships, CGPA 8.7, and an ITherm 2027 abstract accepted. Open to internships and SDE roles.">
   <meta name="theme-color" content="#0d0a08">
   <meta property="og:title" content="Mandeep Kunasani · AI & Full-Stack Developer">
@@ -87,13 +87,6 @@
         <a class="btn btn--line" href="Mandeep_Kunasani_Resume.pdf" download>Download résumé</a>
         <a class="btn btn--link" href="#contact">Say hello</a>
       </div>
-      <button class="voice hero__fade" id="voiceIntro" type="button" aria-pressed="false">
-        <span class="voice__icon">
-          <svg class="voice__play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-          <span class="eq" aria-hidden="true"><i></i><i></i><i></i></span>
-        </span>
-        <span class="voice__txt"><span id="voiceLabel">Hear my 30-second intro</span><small>voice · English</small></span>
-      </button>
     </div>
 
     <div class="hero__photo">
@@ -397,15 +390,12 @@
 <!-- ============ AI ASSISTANT ============ -->
 <button class="bot-fab" id="botFab" type="button" aria-controls="bot" aria-expanded="false">
   <span class="av"><img src="portrait-600.webp" alt="" width="38" height="38"></span>
-  <span class="bot-fab__txt">Ask my AI<small>text or voice</small></span>
+  <span class="bot-fab__txt">Ask my AI<small>about my work</small></span>
 </button>
 <section class="bot" id="bot" role="dialog" aria-label="Ask Mandeep's AI assistant" aria-hidden="true">
   <header class="bot__head">
     <span class="av"><img src="portrait-600.webp" alt="" width="38" height="38"></span>
     <div class="bot__title"><b>Mandeep's AI assistant</b><span>Projects · skills · hiring</span></div>
-    <button class="bot__icon" id="botSpeak" type="button" aria-pressed="false" title="Read answers aloud" aria-label="Read answers aloud">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>
-    </button>
     <button class="bot__icon" id="botClose" type="button" aria-label="Close assistant">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>
     </button>
@@ -414,9 +404,6 @@
   <div class="bot__sugg" id="botSugg"></div>
   <form class="bot__form" id="botForm" autocomplete="off">
     <input id="botInput" type="text" placeholder="Ask me anything about Mandeep…" aria-label="Your question">
-    <button class="bot__icon bot__mic" id="botMic" type="button" aria-label="Ask by voice" title="Ask by voice">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></svg>
-    </button>
     <button class="bot__icon bot__send" type="submit" aria-label="Send">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </button>

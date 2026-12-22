@@ -143,19 +143,6 @@ ul,ol{list-style:none}
 .btn--link{padding:14px 6px;font:500 12px var(--mono);text-transform:uppercase;letter-spacing:.22em;border-bottom:1px solid transparent;border-radius:0}
 .btn--link:hover{border-color:currentColor}
 
-.voice{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:8px 18px 8px 8px;border-radius:99px;background:rgba(243,235,225,.06);border:1px solid var(--night-line);transition:background .25s,border-color .25s}
-.voice:hover{background:rgba(243,235,225,.1);border-color:rgba(243,235,225,.22)}
-.voice__icon{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--clay),var(--amber));color:var(--night)}
-.voice__icon svg{width:14px;height:14px}
-.voice__txt{font-size:13.5px;font-weight:500;text-align:left;line-height:1.25}
-.voice__txt small{display:block;font:10px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--on-night-2)}
-.eq{display:none;gap:2px;align-items:flex-end;height:14px}
-.eq i{width:3px;background:var(--night);border-radius:1px;animation:eq .9s ease-in-out infinite}
-.eq i:nth-child(2){animation-delay:-.3s}.eq i:nth-child(3){animation-delay:-.6s}
-@keyframes eq{0%,100%{height:4px}50%{height:14px}}
-.voice.is-playing .eq{display:flex}
-.voice.is-playing .voice__play{display:none}
-
 .hero__photo{position:relative;align-self:end;justify-self:center;width:min(100%,500px);z-index:1}
 .hero__photo::before{content:"";position:absolute;left:9%;right:9%;bottom:0;height:74%;border-radius:999px 999px 0 0;
   background:linear-gradient(180deg,rgba(233,162,76,.2),rgba(196,83,42,.34));border:1px solid rgba(244,201,131,.2);border-bottom:0}
@@ -428,7 +415,6 @@ ul,ol{list-style:none}
 .bot__form{display:flex;align-items:center;gap:4px;padding:8px 8px 8px 16px;border-top:1px solid var(--night-line)}
 .bot__form input{flex:1;background:none;border:0;outline:0;color:var(--on-night);font:14px var(--sans);min-width:0}
 .bot__form input::placeholder{color:rgba(185,171,155,.6)}
-.bot__mic.is-listening{color:var(--night);background:var(--clay-2);animation:pulse 1.4s infinite}
 .bot__send{background:var(--gold);color:var(--night)!important}
 .bot__send:hover{background:var(--on-night)!important}
 .bot__note{padding:0 16px 10px;font:9.5px var(--mono);letter-spacing:.06em;color:rgba(185,171,155,.6)}

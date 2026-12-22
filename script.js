@@ -261,46 +261,6 @@ function typed() {
   setTimeout(loop, 1800);
 }
 
-/* ---------- voice (shared) ---------- */
-const synth = 'speechSynthesis' in window ? window.speechSynthesis : null;
-let voicePick = null;
-function pickVoice() {
-  if (!synth) return null;
-  const vs = synth.getVoices();
-  return vs.find(v => /en-IN/i.test(v.lang) && /male|ravi|prabhat|rishi/i.test(v.name))
-    || vs.find(v => /en-IN/i.test(v.lang))
-    || vs.find(v => /en-GB|en-US/i.test(v.lang) && /daniel|google uk english male|alex|david|male/i.test(v.name))
-    || vs.find(v => /^en/i.test(v.lang)) || null;
-}
-if (synth) { voicePick = pickVoice(); synth.addEventListener && synth.addEventListener('voiceschanged', () => { voicePick = pickVoice(); }); }
-function speak(text, onEnd) {
-  if (!synth) { onEnd && onEnd(); return null; }
-  synth.cancel();
-  const u = new SpeechSynthesisUtterance(text.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' '));
-  if (voicePick) u.voice = voicePick;
-  u.lang = (voicePick && voicePick.lang) || 'en-IN'; u.rate = 1; u.pitch = 1;
-  u.onend = u.onerror = () => onEnd && onEnd();
-  synth.speak(u);
-  return u;
-}
-
-/* ---------- voice intro ---------- */
-const INTRO = "Hi, I'm Mandeep Kunasani, a computer science student at SRM Institute of Science and Technology in Chennai. " +
-  "I build AI and full-stack products, from an AI and IoT platform for fish and shrimp farmers, to a live school website and ERP with GPS bus tracking. " +
-  "Fourteen of my projects are live, I've completed five internships, and my research abstract on cooling for AI data centers was accepted at ITherm 2027. " +
-  "I'm open to internships and software engineering roles. Thanks for visiting, and feel free to download my résumé or say hello.";
-function initVoiceIntro() {
-  const btn = document.getElementById('voiceIntro'), label = document.getElementById('voiceLabel');
-  if (!btn) return;
-  if (!synth) { btn.hidden = true; return; }
-  const stop = () => { btn.classList.remove('is-playing'); btn.setAttribute('aria-pressed', 'false'); label.textContent = 'Hear my 30-second intro'; };
-  btn.addEventListener('click', () => {
-    if (btn.classList.contains('is-playing')) { synth.cancel(); stop(); return; }
-    btn.classList.add('is-playing'); btn.setAttribute('aria-pressed', 'true'); label.textContent = 'Playing · tap to stop';
-    speak(INTRO, stop);
-  });
-}
-
 /* ---------- AI assistant (runs in the browser, no API key) ---------- */
 const FACTS = {
   email: 'mandeepkunasani@gmail.com', phone: '+91 95734 62444', wa: 'https://wa.me/919573462444',
@@ -348,7 +308,7 @@ const INTENTS = [
   { k: /(ai|ml|machine learning|deep learning|computer vision|nlp|model)/, a: () => `AI/ML work includes ${['AquaSmart', 'SmartVision AI', 'EduInsight AI', 'FoodDE', 'SentinelX', 'FinGuard', 'AgentOS'].join(', ')}, plus his ITherm 2027 research on LSTM-driven cooling. Ask me about any of them by name.` },
   { k: /(project|built|build|made|portfolio|work)/, a: () => `Mandeep has shipped <b>${ALL.length} projects</b> here, ${ALL.filter(p => p.live).length} of them live. Highlights: Margadarsi One (school website + ERP with GPS buses), AquaSmart (AI + IoT aquaculture) and WorkSpace Pro (team SaaS with Razorpay). Ask me about any project by name.` },
   { k: /(where|location|located|based|city|from)/, a: () => `He's based in <b>Chennai, India</b>.` },
-  { k: /(who|about|yourself|introduce|tell me about (him|mandeep))/, a: () => `Mandeep Kunasani is an <b>AI and full-stack developer</b> and B.Tech CSE student at SRM IST, Chennai (CGPA 8.7). He has ${ALL.filter(p => p.live).length} live projects, five completed internships and an ITherm 2027 abstract accepted. Tap "Hear my intro" at the top for a quick voice introduction.` },
+  { k: /(who|about|yourself|introduce|tell me about (him|mandeep))/, a: () => `Mandeep Kunasani is an <b>AI and full-stack developer</b> and B.Tech CSE student at SRM IST, Chennai (CGPA 8.7). He has ${ALL.filter(p => p.live).length} live projects, five completed internships and an ITherm 2027 abstract accepted.` },
   { k: /(thank|thanks|great|awesome|cool|nice)/, a: () => "Glad that helped! Anything else you'd like to know about Mandeep?" },
 ];
 function answer(q) {
@@ -364,8 +324,8 @@ function answer(q) {
 function initBot() {
   const fab = document.getElementById('botFab'), bot = document.getElementById('bot'), log = document.getElementById('botLog');
   const form = document.getElementById('botForm'), input = document.getElementById('botInput');
-  const sugg = document.getElementById('botSugg'), speakBtn = document.getElementById('botSpeak'), mic = document.getElementById('botMic');
-  let readAloud = false, greeted = false;
+  const sugg = document.getElementById('botSugg');
+  let greeted = false;
   const add = (html, who) => {
     const m = document.createElement('div'); m.className = 'msg msg--' + who;
     if (who === 'me') m.textContent = html; else m.innerHTML = html;
@@ -374,17 +334,16 @@ function initBot() {
   const reply = q => {
     const t = document.createElement('div'); t.className = 'msg msg--bot typing'; t.innerHTML = '<i></i><i></i><i></i>';
     log.appendChild(t); log.scrollTop = log.scrollHeight;
-    setTimeout(() => { t.remove(); const a = answer(q); add(a, 'bot'); if (readAloud) speak(a); }, 420 + Math.random() * 380);
+    setTimeout(() => { t.remove(); add(answer(q), 'bot'); }, 420 + Math.random() * 380);
   };
   const ask = q => { q = q.trim(); if (!q) return; add(q, 'me'); reply(q); };
   const open = () => {
     bot.classList.add('is-open'); bot.setAttribute('aria-hidden', 'false'); fab.classList.add('is-hidden'); fab.setAttribute('aria-expanded', 'true');
-    if (!greeted) { greeted = true; add("Hi! I'm Mandeep's AI assistant. Ask me about his projects, skills, internships or how to hire him. You can type, or tap the mic and ask out loud.", 'bot'); }
+    if (!greeted) { greeted = true; add("Hi! I'm Mandeep's AI assistant. Ask me about his projects, skills, internships or how to hire him.", 'bot'); }
     setTimeout(() => input.focus(), 250);
   };
   const close = () => {
     bot.classList.remove('is-open'); bot.setAttribute('aria-hidden', 'true'); fab.classList.remove('is-hidden'); fab.setAttribute('aria-expanded', 'false');
-    if (synth) synth.cancel();
   };
   fab.addEventListener('click', open);
   document.getElementById('botClose').addEventListener('click', close);
@@ -393,28 +352,6 @@ function initBot() {
   ['Is he open to work?', 'Show his best projects', 'What are his skills?', 'Internships', 'Research', 'Download résumé', 'How do I contact him?']
     .forEach(s => { const b = document.createElement('button'); b.type = 'button'; b.textContent = s; b.addEventListener('click', () => ask(s)); sugg.appendChild(b); });
 
-  if (!synth) speakBtn.hidden = true;
-  speakBtn.addEventListener('click', () => {
-    readAloud = !readAloud; speakBtn.classList.toggle('is-on', readAloud); speakBtn.setAttribute('aria-pressed', readAloud);
-    if (!readAloud && synth) synth.cancel();
-    showToast(readAloud ? 'Answers will be read aloud' : 'Read aloud is off');
-  });
-
-  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-  if (!SR) { mic.hidden = true; return; }
-  const rec = new SR(); rec.lang = 'en-IN'; rec.interimResults = true; rec.maxAlternatives = 1;
-  let listening = false;
-  rec.onresult = e => {
-    const r = e.results[e.results.length - 1]; input.value = r[0].transcript;
-    if (r.isFinal) { if (!readAloud) { readAloud = true; speakBtn.classList.add('is-on'); speakBtn.setAttribute('aria-pressed', true); } ask(input.value); input.value = ''; }
-  };
-  rec.onend = () => { listening = false; mic.classList.remove('is-listening'); input.placeholder = 'Ask me anything about Mandeep…'; };
-  rec.onerror = () => { rec.onend(); showToast('Voice input is not available here. Please type instead.'); };
-  mic.addEventListener('click', () => {
-    if (listening) { rec.stop(); return; }
-    try { rec.start(); listening = true; mic.classList.add('is-listening'); input.placeholder = 'Listening…'; if (synth) synth.cancel(); }
-    catch (e) { showToast('Voice input is not available here. Please type instead.'); }
-  });
 }
 
 /* ---------- toast ---------- */
@@ -425,7 +362,6 @@ function showToast(msg) { toast.textContent = msg; toast.classList.add('is-on');
 renderProjects();
 renderMarquee();
 document.getElementById('statLive').dataset.count = ALL.filter(p => p.live).length;
-initVoiceIntro();
 initBot();
 
 document.querySelectorAll('.filter').forEach(b => b.addEventListener('click', () => {
