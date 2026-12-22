@@ -149,7 +149,22 @@ function renderFeatured() {
     </article>`).join('');
 }
 
+function renderQuick() {
+  const el = document.getElementById('quick'); if (!el) return;
+  el.innerHTML = ALL.filter(p => p.feature).map(p => `
+    <article class="qcard">
+      <a href="${esc(p.live)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${esc(p.shot)}" alt="" loading="lazy" width="132" height="84"></a>
+      <div>
+        <h3>${esc(p.name)} <span class="badge badge--live">● live</span></h3>
+        <p>${esc(p.desc)}</p>
+        <span class="qcard__stack">${p.stack.slice(0, 3).map(esc).join(' · ')}</span>
+        <div class="qcard__links"><a href="${esc(p.live)}" target="_blank" rel="noopener">Live site ↗</a><a href="${GH}${esc(p.repo)}" target="_blank" rel="noopener">Code ↗</a></div>
+      </div>
+    </article>`).join('');
+}
+
 function renderProjects() {
+  renderQuick();
   renderFeatured();
   const root = document.getElementById('tiers');
   root.innerHTML = TIERS.map(t => `

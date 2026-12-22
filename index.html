@@ -53,6 +53,7 @@
   </nav>
   <div class="nav__right">
     <span class="nav__clock mono" id="clock">Chennai · --:-- IST</span>
+    <a class="nav__icon" href="https://www.linkedin.com/in/mandeep-kunasani-049171403" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></a>
     <a class="pill pill--gold" href="Mandeep_Kunasani_Resume.pdf" download>Résumé ↓</a>
     <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
   </div>
@@ -77,15 +78,20 @@
     <div class="hero__text">
       <p class="eyebrow mono hero__fade">B.Tech CSE · SRM IST, Chennai</p>
       <h1 class="hero__name"><span class="ln"><span>Mandeep</span></span><span class="ln"><span><em>Kunasani</em></span></span></h1>
-      <p class="hero__role hero__fade">AI &amp; Full-Stack Developer<br>building <span id="typed">intelligent</span> products.</p>
+      <p class="hero__role hero__fade">AI &amp; Full-Stack Developer who ships <span id="typed">intelligent</span> products.</p>
       <p class="hero__lede hero__fade">
-        I build across AI/ML, full-stack web and backend systems: an AI + IoT aquaculture platform,
-        a live school website and ERP with GPS bus tracking, and research on predictive cooling for AI data centers.
+        14 live products, 8 internships and an ITherm 2027 research abstract. I take ideas from model to API to the
+        interface people use, like a school ERP with live GPS bus tracking and an AI + IoT platform for fish farmers.
       </p>
       <div class="hero__cta hero__fade">
         <a class="btn btn--gold" href="#projects">See my work <span>↓</span></a>
         <a class="btn btn--line" href="Mandeep_Kunasani_Resume.pdf" download>Download résumé</a>
         <a class="btn btn--link" href="#contact">Say hello</a>
+      </div>
+      <div class="hero__social hero__fade">
+        <a href="https://www.linkedin.com/in/mandeep-kunasani-049171403" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg><span>LinkedIn</span></a>
+        <a href="https://github.com/mandeepkunasani" target="_blank" rel="noopener" aria-label="GitHub profile"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.1c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.9 1.2 1.9 1.2 1.1 1.9 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.8 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg><span>GitHub</span></a>
+        <a href="mailto:mandeepkunasani@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>mandeepkunasani@gmail.com</span></a>
       </div>
     </div>
 
@@ -122,6 +128,13 @@
         </div>
       </div>
     </div>
+  </section>
+
+
+  <!-- ============ TOP PROJECTS AT A GLANCE ============ -->
+  <section class="quick" aria-label="Top projects at a glance">
+    <div class="quick__head"><span class="mono">Top projects at a glance</span><a class="mono" href="#projects">All 33 projects →</a></div>
+    <div class="quick__grid" id="quick"></div>
   </section>
 
   <!-- skill marquee -->
@@ -398,7 +411,9 @@
         <div class="contact__actions">
           <a class="btn btn--gold" href="mailto:mandeepkunasani@gmail.com?subject=Hello%20Mandeep">Say hello <span>→</span></a>
           <button class="btn btn--line" type="button" id="copyEmail">Copy email</button>
+          <a class="btn btn--line" href="https://www.linkedin.com/in/mandeep-kunasani-049171403" target="_blank" rel="noopener">LinkedIn ↗</a>
           <a class="btn btn--line" href="https://wa.me/919573462444?text=Hi%20Mandeep%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener">WhatsApp</a>
+          <a class="btn btn--line" href="Mandeep_Kunasani_Resume.pdf" download>Résumé ↓</a>
         </div>
       </div>
       <div class="term mono reveal" aria-label="Contact details">
@@ -429,6 +444,7 @@
     <span>Support</span>
     <a href="mailto:mandeepkunasani@gmail.com">mandeepkunasani@gmail.com</a>
     <a href="tel:+919573462444">+91 95734 62444</a>
+    <a href="https://www.linkedin.com/in/mandeep-kunasani-049171403" target="_blank" rel="noopener">LinkedIn</a>
   </div>
   <a href="#top" class="footer__top mono">↑ Top</a>
 </footer>
